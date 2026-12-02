@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>내 SNS 보험 비서 만들기</title>
+<meta name="description" content="신인 GFC AI 교육. 내 보험 비서 만들기, 글 한 편, 프로필 페이지, 광고심의 조심할 점.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="내 SNS 보험 비서 만들기">
+<meta property="og:image" content="https://freelandx-ops.github.io/profile/og-logo-260916c.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#191f28;--sub:#4e5968;--dim:#8b95a1;--blue:#1b64da;--line:#e5e8eb;--bg:#f2f4f6}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:#fff;color:var(--ink);font:400 42px/1.5 Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;overflow:hidden}
+section{display:none;position:fixed;left:50%;top:50%;width:1600px;height:900px;margin:-450px 0 0 -800px;transform:scale(var(--z,1));padding:104px 120px 90px;flex-direction:column;background:#fff}
+section.on{display:flex}
+section.mid{justify-content:center}
+h1{font-weight:800;font-size:80px;line-height:1.27;letter-spacing:-.04em;margin:0 0 58px}
+.mid h1{font-size:118px;margin-bottom:30px}
+p{margin:0 0 24px}
+b{font-weight:800}
+a{color:inherit}
+.p{color:var(--blue);font-weight:800}
+.p b{color:inherit}
+.sub{color:var(--sub)}
+.dim{color:var(--dim)}
+:focus-visible{outline:4px solid #f5a300;outline-offset:3px}
+.k{display:grid;grid-template-columns:330px 1fr;align-items:baseline;row-gap:34px;font-size:46px;line-height:1.35;color:var(--sub);margin:0}
+.k dt{font-size:60px;font-weight:800;color:var(--ink)}
+.k dd{margin:0}
+.k .p{color:var(--blue)}
+ol.n{list-style:none;margin:0;padding:0;counter-reset:n;font-size:50px;line-height:1.35}
+ol.n li{counter-increment:n;display:grid;grid-template-columns:86px 1fr;margin-bottom:32px}
+ol.n li:before{content:counter(n);color:#b0b8c1;font-weight:800}
+ol.n li.p:before{color:var(--blue)}
+ol.n.s{font-size:42px}ol.n.s li{margin-bottom:30px}
+.src{font-size:23px;line-height:1.45;color:var(--dim);margin:auto 0 0;font-weight:400}
+.foot{margin:auto 0 0}
+button,.btn{font:800 36px/1.3 Pretendard,"Noto Sans KR",sans-serif;letter-spacing:-.02em;border:0;border-radius:14px;background:var(--blue);color:#fff;padding:24px 44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.q{background:var(--bg);color:var(--sub)}
+.btn.m{font-size:34px;padding:14px 30px}
+.row{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:0}
+.row.foot{margin-top:auto}
+pre{font:inherit;white-space:pre-wrap;margin:0 0 50px;font-size:46px;line-height:1.5}
+pre.h{display:none}
+form{display:flex;flex-direction:column;gap:56px}
+label{display:block;font-weight:800;font-size:46px;line-height:1.35}
+label small{display:block;font-weight:400;color:var(--dim);font-size:28px;margin:6px 0 10px}
+input,textarea{width:100%;font:400 42px/1.4 Pretendard,"Noto Sans KR",sans-serif;letter-spacing:-.02em;color:var(--ink);padding:12px 0;border:0;border-bottom:3px solid var(--line);background:transparent;border-radius:0}
+input:focus,textarea:focus{border-color:var(--blue);outline:0}
+textarea{height:190px;resize:none}
+.say{font-size:42px;line-height:1.55;white-space:pre-line}
+.say.g{color:var(--dim)}
+.big{font-size:60px;line-height:1.5;font-weight:700;letter-spacing:-.03em}
+.two{display:grid;grid-template-columns:1fr 520px;gap:60px}
+.pic{background:var(--bg);border-radius:24px;padding:34px;font-size:26px;line-height:1.4;color:var(--sub);align-self:start;display:flex;flex-direction:column;gap:18px}
+.pic div{background:#fff;border-radius:14px;padding:22px 24px}
+.pic .on{background:var(--blue);color:#fff;font-weight:800;font-size:34px;padding:56px 24px;text-align:center}
+#quiz div{display:grid;grid-template-columns:1fr 300px;align-items:center;padding:11px 0;font-size:40px}
+#quiz button{justify-self:end;width:290px;padding:12px 0;font-size:30px}
+#quiz button.a{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 3px var(--blue)}
+details{border-bottom:2px solid var(--line);padding:11px 0}
+summary{font-weight:700;cursor:pointer;font-size:34px}
+details p,details .row{font-size:28px;margin:8px 0;color:var(--sub)}
+details button{font-size:24px;padding:12px 24px}
+iframe{width:100%;height:560px;border:2px solid var(--line);border-radius:16px;background:#fff}
+#bar{position:fixed;right:20px;bottom:16px;display:flex;gap:8px;align-items:center;z-index:4;opacity:0;transition:opacity .2s}
+#bar.show,#bar:focus-within{opacity:1}
+#bar button,#no{font-size:15px;font-weight:600;background:var(--bg);color:var(--sub);border-radius:8px;padding:7px 14px}
+#no{background:transparent}
+#toc,#pk{display:none;position:fixed;inset:0;background:#fff;z-index:5;padding:50px 70px;overflow:auto;font-size:21px}
+#toc.on,#pk.on{display:block}
+#toc div{columns:3;margin-top:24px}
+#toc a{display:block;padding:7px 0;break-inside:avoid;text-decoration:none}
+#toc button,#pk button{font-size:18px;padding:10px 20px;border-radius:8px}
+#pk pre{font-size:24px;line-height:1.55;margin:24px 0 0;max-width:46em}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:9vh;background:var(--ink);color:#fff;padding:16px 30px;border-radius:12px;font-size:22px;visibility:hidden;z-index:6}
+#toast.on{visibility:visible}
+@media(prefers-reduced-motion:reduce){#bar{transition:none}}
+@media(max-width:900px){
+html,body{height:auto}
+body{overflow:auto;font-size:18px}
+section,section.on{display:block;position:static;width:auto;height:auto;margin:0;transform:none;padding:44px 22px;border-bottom:1px solid var(--line)}
+h1{font-size:30px;margin-bottom:24px}.mid h1{font-size:40px;margin-bottom:14px}
+.k,.k[style]{grid-template-columns:minmax(84px,max-content) 1fr!important;column-gap:18px;font-size:18px;row-gap:16px}.k dt{font-size:22px}
+ol.n,ol.n.s{font-size:18px}ol.n li{grid-template-columns:34px 1fr;margin-bottom:16px!important}
+.src{font-size:13px;margin-top:20px}.foot{margin-top:24px}
+button,.btn,.btn.m{font-size:18px;padding:13px 22px;border-radius:10px}
+pre,.say{font-size:18px;margin-bottom:22px}.big{font-size:23px!important}
+form{gap:26px}label{font-size:19px}label small{font-size:14px}input,textarea{font-size:18px}textarea{height:110px}
+.two,.two[style]{grid-template-columns:1fr!important;gap:26px}.pic{padding:18px;font-size:15px}.pic .on{font-size:18px;padding:30px 12px}
+#quiz div{grid-template-columns:1fr 118px;font-size:17px}#quiz button{width:112px;font-size:14px;padding:10px 0}
+summary{font-size:18px}details p{font-size:16px}details button{font-size:16px}
+iframe{height:380px}
+#bar{opacity:1}#bar #nx,#bar #pv0,#bar #fs,#no{display:none}
+#toc,#pk{padding:24px}#toc div{columns:1}#pk pre{font-size:16px}
+section [style]{font-size:inherit!important}section h1[style]{font-size:34px!important}section .k dt{max-width:46vw}
+}
+</style>
+</head>
+<body>
+
+<section class="mid" data-n="표지"><h1 style="font-size:132px">내 SNS<br>보험 비서 만들기</h1><p class="sub" style="font-size:44px">유영곤 컨설팅 팀장<br>2026년 12월 2일</p></section>
+
+<section data-n="오늘 순서"><h1>오늘 하는 순서</h1><dl class="k"><dt>20분</dt><dd>이론. AI에 무엇을 어디에 넣는지</dd><dt>32분</dt><dd>실전. 비서, 글 한 편, 내 페이지</dd><dt>8분</dt><dd>올리기 전에 조심할 것</dd></dl><p class="foot sub">막히면 넘어가셔도 됩니다. 이 화면을 링크로 보내 드리니<br>집에서 노트북 크롬으로 열어 이어서 하세요.</p></section>
+
+<section class="mid" data-n="이론"><h1>이론</h1><p class="sub">어디에 무엇을 넣는지 알면 AI의 답이 달라집니다</p></section>
+
+<section data-n="SNS에서 보험까지"><h1>SNS에서 보험까지 가는 길</h1><dl class="k" style="grid-template-columns:400px 1fr"><dt>멈춘다</dt><dd>첫 줄을 보고</dd><dt>읽는다</dt><dd>본문을 보고</dd><dt>찾아본다</dt><dd>소개글과 내 페이지를 보고</dd><dt>말을 건다</dt><dd>마지막 줄을 보고</dd></dl><p class="foot p">그다음 만나서 보험으로 풉니다</p></section>
+
+<section data-n="한 사람 정하기"><h1>글을 쓰기 전에<br>한 사람을 정합니다</h1><p class="dim">보험이 필요한 모든 분께</p><p class="big p" style="margin-top:40px">어린 자녀를 둔 30대 부부.<br>한 사람이 아프면 생활비가 끊기는 것이 걱정</p><p class="foot sub">이렇게 정하면 첫 줄이 나옵니다. 「내가 쉬면 생활비는 어쩌지」</p></section>
+
+<section data-n="나를 모르는 AI"><h1>나를 모르는 AI</h1><div class="say g">보험, 가입은 쉬운데 청구할 때 후회하는 경우가 많아요.
+
+✔ 가입 전 "보장 범위"보다 "면책·감액 조항"을 먼저 읽기
+✔ 실손은 중복 가입해도 비례보상이라 실익이 없음
+(가운데 줄임)
+보험은 많이 드는 게 아니라 "필요한 것만 정확히" 드는 겁니다.
+#보험 #보험팁 #재테크</div><p class="src">시킨 말은 「보험 글 하나 써 줘」. 2026년 12월 1일 Claude가 실제로 쓴 답의 일부</p></section>
+
+<section data-n="나를 아는 AI"><h1>나를 아는 AI</h1><div class="big">아이 열 나서 어린이집 전화를 받으면,<br>마음이 먼저 바빠져요.<br>그때 "내가 쉬면 생활비는 어쩌지"<br>하는 생각도 같이 와요.</div><p class="src">시킨 말은 똑같이 「보험 글 하나 써 줘」. 돕는 분, 걱정, 경력, 말투를 먼저 알려 준 답의 일부(2026년 12월 1일 Claude)</p></section>
+
+<section data-n="AI는 나를 모릅니다"><h1>AI는 나를 모릅니다.<br>네 가지를 알려 줍니다</h1><dl class="k"><dt>나</dt><dd>이름, 전에 한 일, 잘 아는 것</dd><dt>돕는 분</dt><dd>누구고 무엇을 걱정하는지</dd><dt>지킬 것</dt><dd>글 쓰는 순서, 쓰면 안 되는 말</dd><dt>말투</dt><dd>내가 직접 쓴 글</dd></dl></section>
+
+<section data-n="넣는 자리 세 곳"><h1>AI에 넣는 자리는<br>세 곳입니다</h1><dl class="k"><dt class="p">지침</dt><dd>늘 지켜야 할 것. 직원에게 주는 업무 설명서</dd><dt>파일</dt><dd>찾아볼 자료. 책상에 둔 서류</dd><dt>채팅창</dt><dd>지금 시킬 일. 말로 하는 부탁</dd></dl></section>
+
+<section data-n="무엇을 어디에"><h1>무엇을 어디에 넣나요</h1><dl class="k"><dt>지침</dt><dd>내 소개, 돕는 분, 쓰지 않을 말. 처음에 한 번</dd><dt>파일</dt><dd>내말투.txt, 내가 쓴 글. 자료가 생길 때</dd><dt>채팅창</dt><dd>첫 줄 써 줘, 이 문장 고쳐 줘. 시킬 때마다</dd></dl><p class="foot p">고객 이름, 병력, 증권, 고객과 나눈 카톡은<br>어디에도 넣지 않습니다</p></section>
+
+<section data-n="채팅창에만 넣으면"><h1>설정문을 채팅창에만 넣으면</h1><p class="big" style="font-weight:400">그 채팅에서는 잘 따릅니다.<br>새 채팅을 열면 설정문이 없습니다.</p><p class="big p" style="margin-top:50px">지침에 넣으면 같은 프로젝트에서<br>새 채팅을 열어도 먼저 읽습니다</p></section>
+
+<section data-n="맞혀 보기" style="padding-bottom:40px"><h1 style="margin-bottom:34px">이건 어디에 넣을까요</h1><div id="quiz"></div></section>
+
+<section data-n="시키는 법"><h1>채팅창에는 네 가지를 적습니다</h1><dl class="k" style="grid-template-columns:420px 1fr"><dt>무엇을</dt><dd>스레드 첫 줄을</dd><dt>얼마나</dt><dd>다섯 개 써 줘</dd><dt>어떤 모양</dt><dd>장면이 보이게 쓰고</dd><dt>뺄 것</dt><dd>겁주는 말은 빼 줘</dd></dl><p class="foot sub">마음에 안 들면 「두 번째만 더 짧게」처럼 고칠 곳을 짚습니다</p></section>
+
+<section data-n="AI 티"><h1>AI가 쓴 글은 여기서 들킵니다</h1><dl class="k" style="grid-template-columns:760px 1fr"><dt class="dim" style="font-size:44px;font-weight:400;color:var(--dim)">많이 드는 게 아니라 필요한 것만</dt><dd>대조 문장은 한 번만</dd><dt style="font-size:44px;font-weight:400;color:var(--dim)">✔ 확인 ✔ 점검 ✔ 유지</dt><dd>목록 말고 말로 잇기</dd><dt style="font-size:44px;font-weight:400;color:var(--dim)">준비하는 것이 중요합니다</dt><dd>교훈은 지우기</dd><dt style="font-size:44px;font-weight:400;color:var(--dim)">많은 분들이 고민하십니다</dt><dd>장면으로 바꾸기</dd></dl><p class="foot p">소리 내 읽고, 내가 안 쓰는 말을 고칩니다</p></section>
+
+<section class="mid" data-n="실전"><h1>실전</h1><p class="sub">ChatGPT와 Claude 중 하나를 열어 주세요</p></section>
+
+<section data-n="질문 1, 2" style="padding-top:76px;padding-bottom:60px"><h1 style="margin-bottom:34px">나를 알려 주는 질문</h1><form id="f0" autocomplete="off" onsubmit="return false" style="gap:38px"></form><div class="row foot"><button class="q" id="fill">빈칸을 예시로 채우기</button><button class="q" id="clr">내 답 모두 지우기</button><span class="dim" style="font-size:26px">답은 지금 쓰는 브라우저에만 남습니다</span></div></section>
+<section data-n="질문 3, 4"><h1 style="margin-bottom:46px">나를 알려 주는 질문</h1><form id="f1" autocomplete="off" onsubmit="return false"></form></section>
+<section data-n="질문 5, 6"><h1 style="margin-bottom:40px">나를 알려 주는 질문</h1><form id="f2" autocomplete="off" onsubmit="return false" style="gap:34px"></form></section>
+<section data-n="질문 7, 8"><h1 style="margin-bottom:46px">나를 알려 주는 질문</h1><form id="f3" autocomplete="off" onsubmit="return false"></form></section>
+
+<section data-n="설정문 복사"><h1>내 설정문이 나왔습니다</h1><p class="big" style="font-weight:400">복사만 하고 다음 장으로 갑니다.<br>채팅창에 붙이지 않습니다.</p><div class="row" style="margin-top:50px"><button data-copy="setB">설정문 복사</button><button class="q" data-peek="setB">내용 보기</button></div><pre class="h" id="setB"></pre><p class="foot p">넣을 자리는 지침입니다</p></section>
+
+<section data-n="ChatGPT에 넣기"><h1 style="margin-bottom:14px">ChatGPT에 지침 넣기</h1><p class="sub" style="margin-bottom:44px">ChatGPT를 쓰는 분만</p><div class="two"><ol class="n" style="font-size:44px"><li><span>왼쪽 <b>프로젝트</b> 옆 <b>+</b></span></li><li><span>이름 <b>내 보험 비서</b>, <b>프로젝트 만들기</b></span></li><li><span>오른쪽 위 <b>점 세 개</b>, <b>프로젝트 설정</b></span></li><li class="p"><span>지침 칸에 설정문 붙이고 저장</span></li></ol><div class="pic">프로젝트 설정<div class="on">지침</div><span class="dim">채팅창에는 붙이지 않습니다</span></div></div><p class="src">메뉴 이름은 <a target="_blank" rel="noopener" href="https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt">OpenAI 도움말</a>(2026년 12월 1일) 기준. 그림은 실제 화면과 다를 수 있습니다</p></section>
+
+<section data-n="Claude에 넣기"><h1 style="margin-bottom:14px">Claude에 지침 넣기</h1><p class="sub" style="margin-bottom:40px">Claude를 쓰는 분만</p><div class="two"><ol class="n" style="font-size:41px"><li><span>왼쪽 <b>프로젝트(Projects)</b></span></li><li><span><b>새 프로젝트(New Project)</b>, 이름은 내 보험 비서<br><span class="dim" style="font-size:30px">설명 칸에는 설정문을 붙이지 않기(AI가 안 읽음)</span></span></li><li><span><b>지침 설정(Set project instructions)</b></span></li><li class="p"><span>설정문 붙이고 저장(Save instructions)</span></li></ol><div class="pic">프로젝트 화면<div class="on">지침</div><div>파일 +</div><span class="dim">채팅창에는 붙이지 않습니다</span></div></div><p class="src">메뉴 이름은 <a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects">Claude 도움말</a>(2026년 12월 1일) 영어 기준. 그림은 실제 화면과 다를 수 있습니다</p></section>
+
+<section data-n="파일 넣기"><h1>내 말투 파일 넣기</h1><ol class="n"><li><span><b>내말투.txt</b> 받기</span></li><li><span>프로젝트 화면에서 <b>파일</b>이나 <b>소스 추가</b> (Claude는 <b>+</b>)</span></li><li class="p"><span>받은 파일 올리기</span></li></ol><div class="row" style="margin-top:20px"><button id="dlt">내말투.txt 받기</button><button class="q" data-copy="talkB">파일을 못 올리면 복사</button></div><pre class="h" id="talkB"></pre><p class="foot sub">복사한 글은 지침 맨 아래에 붙입니다</p></section>
+
+<section data-n="확인하기"><h1>들어갔는지 물어봅니다</h1><pre id="p0">내가 누구를 돕는 사람인지,
+글에 쓰지 않을 것이 무엇인지,
+내 말투 파일이 보이는지 말해 줘.</pre><div class="row"><button data-copy="p0">복사</button></div><p class="foot p" style="margin-bottom:14px">왼쪽 내 보험 비서를 누르고, 그 화면의 채팅창에 붙이기</p><p class="sub" style="margin:0;font-size:34px">내 답이 나오면 성공. 모른다고 하면 프로젝트 밖의 채팅이거나 지침이 저장되지 않은 것입니다</p></section>
+
+<section data-n="소개글"><h1>소개글 시키기</h1><pre id="p1">내 SNS 소개글을 네 줄로 써 줘. 모두 합쳐 150자 안쪽이야.
+누구를 돕는지, 전에 무슨 일을 했는지,
+어떤 글을 올리는지가 보이면 돼.
+회사 이름, 보험 상품, 연락처는 빼 줘.</pre><div class="row"><button data-copy="p1">복사</button></div><p class="foot p">내 보험 비서의 채팅창에 붙이기</p></section>
+
+<section data-n="소재"><h1>소재 시키기</h1><pre id="p2">내가 돕는 사람이 걱정을 시작하는 순간을 다섯 개 적어 줘.
+언제 어디서 그 생각이 드는지 장면으로 적고,
+내 경력으로 가장 잘 쓸 수 있는 것을 하나 골라 줘.</pre><div class="row"><button data-copy="p2">복사</button></div><p class="foot p">내 보험 비서의 채팅창에 붙이기</p></section>
+
+<section data-n="첫 줄"><h1>첫 줄 시키기</h1><pre id="p3">고른 소재로 스레드 첫 줄을 다섯 개 써 줘.
+휴대폰에서 한 줄에 읽히는 길이로 쓰고
+겁주거나 부풀리지 마.</pre><div class="row"><button data-copy="p3">복사</button></div><p class="foot p">내 보험 비서의 채팅창에 붙이기</p></section>
+
+<section data-n="본문" style="padding-top:76px;padding-bottom:60px"><h1 style="margin-bottom:38px">본문 시키기</h1><pre id="p4" style="margin-bottom:36px">첫 줄은 이것으로 할게.
+(고른 첫 줄을 여기에 적기)
+
+이어지는 글을 500자 안쪽으로 써 줘.
+확인하지 않은 숫자와 내가 말하지 않은 경험은 쓰지 마.</pre><div class="row"><button data-copy="p4">복사</button></div><p class="foot p">괄호 줄을 바꾼 뒤, 내 보험 비서의 채팅창에 보내기</p></section>
+
+<section data-n="말투 고치기" style="padding-top:76px;padding-bottom:60px"><h1 style="margin-bottom:44px">내 말투로 고치기</h1><ol class="n"><li class="p"><span>복사해 내 보험 비서의 채팅창에 붙이기</span></li><li><span>고칠 글 아래 괄호를 <b>받은 본문</b>으로 바꾸기</span></li><li><span>소리 내 읽고 한 군데는 직접 고치기</span></li></ol><div class="row" style="margin-top:20px"><button data-copy="p5">말투 프롬프트 복사</button><button class="q" data-peek="p5">내용 보기</button></div><pre class="h" id="p5"></pre><p class="foot sub">파일을 못 읽을 때를 대비해 내가 쓴 세 문장도 들어 있습니다.<br>초안은 임시저장에만 둡니다.</p></section>
+
+<section data-n="깃허브란"><h1>깃허브는 내 페이지를 두는 곳</h1><dl class="k" style="grid-template-columns:420px 1fr"><dt>저장소</dt><dd>인터넷에 있는 내 폴더</dd><dt>index.html</dt><dd>내 페이지가 적힌 파일</dd><dt>Commit</dt><dd>저장 단추</dd><dt>Pages</dt><dd>파일을 인터넷 주소로 바꾸는 기능</dd></dl></section>
+
+<section data-n="페이지 파일 받기"><h1>내 페이지 파일 받기</h1><div class="two" style="grid-template-columns:1fr 600px"><div><p>오늘 받는 파일에는<br>이름과 연습 문구만 들어 있습니다.</p><div class="row"><button id="dl">연습용 index.html 받기</button></div><p class="sub" style="font-size:34px;margin-top:44px">오른쪽 전체 페이지는 회사 확인 뒤에 올립니다.<br>index (1).html로 받아지면 index.html로 고칩니다.</p><div class="row"><button class="q" id="dl2" style="font-size:28px;padding:16px 28px">회사 확인 뒤 전체 페이지 받기</button></div></div><iframe id="pv" title="내 페이지 미리 보기" sandbox></iframe></div></section>
+
+<section data-n="깃허브 아이디"><h1>내 깃허브 아이디 적기</h1><label for="gid">영문 아이디<small>이메일 말고, 깃허브 오른쪽 위 사진을 누르면 보이는 이름</small></label><input id="gid" autocapitalize="off" spellcheck="false"><p class="sub" style="margin-top:50px">가입 인증 메일부터 확인하세요.<br>아이디를 적으면 다음 장의 단추가 내 주소로 바뀝니다.</p></section>
+
+<section data-n="깃허브에 올리기" style="padding-top:70px;padding-bottom:40px"><h1 style="margin-bottom:34px">깃허브에 올리기</h1><ol class="n" style="font-size:33px;line-height:1.45"><li style="margin-bottom:20px"><span><a class="btn m" target="_blank" rel="noopener" href="https://github.com/new?name=profile&amp;visibility=public">저장소 만들기</a><br>profile, <b>Public</b> 확인, <b>Add README</b> 켜고 <b>Create repository</b></span></li><li style="margin-bottom:20px"><span><a class="btn m" id="g2" target="_blank" rel="noopener">파일 올리기</a><br>index.html 끌어다 놓기, main에 저장, <b>Commit changes</b>(<b>Propose changes</b>일 수도 있음)</span></li><li style="margin-bottom:20px"><span><a class="btn m" id="g3" target="_blank" rel="noopener">페이지 켜기</a><br><b>Deploy from a branch</b>, 브랜치 <b>main</b>, 폴더 <b>/(root)</b>, <b>Save</b></span></li><li style="margin-bottom:0"><span><a class="btn m" id="g4" target="_blank" rel="noopener">내 주소 열기</a><br><span id="gurl"></span> 10분쯤 걸릴 수 있습니다. 404면 새로고침하고 파일 이름을 봅니다.</span></li></ol></section>
+
+<section data-n="디자인 바꾸기" style="padding-top:80px"><h1>디자인은 집에서 바꿉니다</h1><ol class="n s"><li><span>프롬프트를 복사해 <b>프로젝트 밖 새 채팅</b>에 붙이기</span></li><li><span>AI가 준 코드 <b>전체</b>를 메모장에 붙이기</span></li><li><span>모든 파일, UTF-8, index.html로 저장하기</span></li><li><span>회사 확인 뒤 파일 올리기로 다시 올리기</span></li></ol><div class="row"><button data-copy="p6">디자인 프롬프트 복사</button><button class="q" data-peek="p6">내용 보기</button></div><pre class="h" id="p6"></pre><p class="src">Anthropic frontend-design 지침(Apache License 2.0)을 한국어 초보자용으로 줄이고 고쳐 썼습니다</p></section>
+
+<section data-n="뉴스" style="padding-top:76px;padding-bottom:56px"><h1 style="margin-bottom:36px">보험 업무광고로<br>과태료나 업무정지를 받았습니다</h1><p>유튜브로 보험 업무광고를 하면서 필수 사항을 빠뜨리고<br>사전심의를 받지 않은 대리점과 설계사입니다.</p><div class="row" style="margin-top:20px"><a class="btn" target="_blank" rel="noopener" href="https://www.fsc.go.kr/no010101/88267">금융위원회 보도자료 열기</a></div><p class="foot p">금융 정보를 쓴 글이라도<br>상담 연락처나 카톡을 같이 주면 업무광고로 봅니다</p><p class="src" style="margin-top:16px">금융위원회 2026년 11월 30일</p></section>
+
+<section data-n="조심할 것 1~3"><h1>올리기 전에 조심할 것</h1><ol class="n s"><li><span>블로그와 SNS도 상담 연락처나 카톡을 붙이면 <b>업무광고</b>로 봅니다. 연락처가 없어도 가입을 이끄는 글이면 업무광고가 될 수 있습니다.</span></li><li><span>업무광고는 <b>올리기 전에</b> 준법감시 심의를 받고, 소개 페이지도 먼저 확인합니다.</span></li><li><span>이름과 등록번호, 설명서와 약관 안내, 기존 계약 해지 때 불이익, 확인필 번호와 기간을 <b>어디에 넣는지</b> 회사에 묻고, 고치면 다시 확인받습니다.</span></li></ol></section>
+
+<section data-n="조심할 것 4~6"><h1>올리기 전에 조심할 것</h1><ol class="n s" style="counter-reset:n 3"><li><span>확인필 번호는 <b>회사가 준 것만</b> 씁니다.</span></li><li><span>수익률과 종목 추천을 쓰지 않고, AI가 준 숫자는 <b>원문을 열어</b> 보고 출처를 붙입니다.</span></li><li><span>고객의 이름, 병력, 증권, 카톡은 <b>AI에 넣지 않습니다.</b></span></li></ol><p class="foot p">올려도 되는지는 회사 준법감시의 답을 따릅니다</p></section>
+
+<section data-n="이번 주 과제"><h1>이번 주에 할 일</h1><ol class="n"><li><span>하루 뒤 초안을 읽고 한 줄 고치기</span></li><li><span>회사에 확인하기</span></li><li><span>확인받은 글 한 편 올리기</span></li><li><span>사흘 뒤 조회와 답글을 비서에게 알려 주기</span></li></ol><div class="row" style="margin-top:20px"><button data-copy="p7">비서에게 보낼 글 복사</button><button class="q" data-peek="p7">내용 보기</button></div><pre class="h" id="p7">지난 글의 결과야.
+조회:
+답글:
+
+어디서 끊겼는지 하나만 짚어 줘.
+다음 글에서 바꿀 것도 하나만 적어 줘.</pre></section>
+
+<section data-n="막혔을 때" style="padding-top:70px;padding-bottom:40px"><h1 style="margin-bottom:24px">막혔을 때</h1><div>
+<details name="h"><summary>가입이 안 됐어요</summary><p><a target="_blank" rel="noopener" href="https://chatgpt.com">ChatGPT</a>, <a target="_blank" rel="noopener" href="https://claude.ai">Claude</a>, <a target="_blank" rel="noopener" href="https://www.instagram.com/accounts/emailsignup/">인스타그램</a>, <a target="_blank" rel="noopener" href="https://www.threads.com">스레드</a>, <a target="_blank" rel="noopener" href="https://github.com/signup">깃허브</a>. 스레드는 인스타그램 계정으로 로그인합니다.</p></details>
+<details name="h"><summary>인증 메일이 안 오거나 비밀번호를 몰라요</summary><p>스팸함과 프로모션함을 보고, 없으면 다시 보내기를 누릅니다. 비밀번호는 로그인 화면의 찾기를 누르고 다른 분께 알려 주지 마세요.</p></details>
+<details name="h"><summary>프로젝트 메뉴가 안 보여요</summary><p>로그인했는지 보고 왼쪽 메뉴를 펼칩니다. 없으면 새 채팅에 설정문을 붙여 오늘만 쓰고, 나중에 지침으로 옮깁니다.</p></details>
+<details name="h"><summary>비서가 나를 몰라요</summary><p>프로젝트 밖의 채팅입니다. 왼쪽에서 내 보험 비서를 누르고 그 안에서 새 채팅을 엽니다.</p></details>
+<details name="h"><summary>깃허브에 profile이 이미 있대요</summary><p>안에 쓰는 파일이 없는지 먼저 봅니다. 없으면 파일 올리기부터 합니다. index.html은 새 파일로 바뀝니다.</p></details>
+<details name="h"><summary>깃허브 화면이 영어예요</summary><p>크롬에서 빈 곳을 오른쪽으로 눌러 한국어로 번역합니다. 단추 이름이 헷갈리면 번역을 끕니다.</p></details>
+<details name="h"><summary>파일이 안 받아져요</summary><p>카톡 안에서 연 화면이면 주소를 복사해 노트북 크롬에서 엽니다.</p></details>
+
+</div><p class="foot sub" style="font-size:28px">그래도 안 되면 막힌 화면을 사진으로 찍어 유영곤 팀장에게 보내 주세요. 비밀번호와 고객 정보는 가려 주세요.</p></section>
+
+<section data-n="다른 컴퓨터에서"><h1>다른 컴퓨터에서 이어서 하기</h1><ol class="n s"><li><span>지금 컴퓨터에서 <b>내 답 복사</b>를 눌러 나에게 카톡으로 보내기</span></li><li><span>다른 컴퓨터에서 이 화면을 열고 아래에 붙이기</span></li><li class="p"><span>불러오기 누르기</span></li></ol><textarea id="impT" aria-label="복사한 내 답" style="height:110px;margin:0 0 36px"></textarea><div class="row"><button id="exp">내 답 복사</button><button class="q" id="imp">불러오기</button></div></section>
+
+<div id="bar"><span id="no"></span><button id="tocB">차례</button><button id="fs">전체화면</button><button id="pv0">이전</button><button id="nx">다음</button></div>
+<div id="toc"><button class="q" id="tocX">닫기</button><div></div></div>
+<div id="pk"><button class="q" id="pkX">닫기</button><pre></pre></div>
+<div id="toast" role="status"></div>
+<script>
+(function(){
+var Q=[
+["who","어떤 분을 돕고 싶나요?","어린 자녀를 둔 30대 부부"],
+["worry","그분은 요즘 무엇을 걱정하나요?","한 사람이 아프면 생활비가 끊기는 것"],
+["job","보험을 하기 전에 어떤 일을 했나요?","어린이집 교사"],
+["know","그 일을 하면서 무엇을 잘 알게 됐나요?","부모가 언제 불안해하는지"],
+["ins","어떤 보험으로 도울 수 있나요?","건강보험, 종신보험"],
+["talk","오늘 있었던 일을 친구에게 말하듯 세 문장 적어 주세요","오늘 점심에 김치찌개 먹었는데 진짜 맛있었어요~\n지하철이 늦어서 좀 뛰었네요\n집에 가면 일찍 자려고요","AI가 내 말투를 배우는 데만 씁니다. 다른 사람 이름은 적지 마세요"],
+["no","내 글에서 절대 쓰기 싫은 말은?","겁주는 말, 부풀린 말"],
+["name","SNS에서 쓸 이름은?","홍길동"]];
+var KEY="sns-bot-1202",A={};
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+function $(i){return document.getElementById(i)}
+function v(k){return(A[k]||"").trim()}
+function g(k,l){return v(k)||"("+l+")"}
+function toast(t){var e=$("toast");e.textContent=t;e.className="on";clearTimeout(toast.t);toast.t=setTimeout(function(){e.className=""},1800)}
+function copy(t){
+function old(){var x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}x.remove();toast(ok?"복사했습니다":"복사가 막혔습니다. 글을 끌어서 복사해 주세요")}
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){toast("복사했습니다")},old);else old()}
+Q.forEach(function(q,i){
+var l=document.createElement("label"),x=document.createElement(q[0]==="talk"?"textarea":"input");
+l.htmlFor="q_"+q[0];l.textContent=(i+1)+". "+q[1];
+var s=document.createElement("small");s.textContent=q[3]||("예) "+q[2]);l.appendChild(s);
+x.id="q_"+q[0];x.addEventListener("input",function(){A[q[0]]=x.value;save()});
+l.appendChild(x);$("f"+(i>>1)).appendChild(l)});
+function load(){Q.forEach(function(q){$("q_"+q[0]).value=A[q[0]]||""});$("gid").value=A.gid||""}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}draw()}
+function setup(){return "너는 내 SNS 보험 비서다.\n이름: "+g("name","이름")+"\n돕는 사람: "+g("who","돕는 사람")+"\n그분의 걱정: "+g("worry","걱정")+"\n내 경력: "+g("job","경력")+"\n내가 잘 아는 것: "+g("know","잘 아는 것")+"\n도울 수 있는 보험: "+g("ins","보험")+"\n안 쓰는 말: "+g("no","안 쓰는 말")+"\n\n말투는 파일 내말투.txt를 따라 한다. 파일이 없으면 아래 붙인 글을 따르고, 그것도 없으면 쉬운 존댓말로 쓴다.\n\n글은 이 순서로 쓴다.\n1. 그분이 걱정하는 순간\n2. 그대로 두면 생기는 일\n3. 미리 확인할 것\n4. 마지막에 할 일 하나\n\n지킬 것\n상품 이름, 상담, 연락처를 쓰지 않는다.\n모르는 숫자를 만들지 않고 숫자에는 출처를 붙인다.\n내가 말하지 않은 경험과 고객 이야기를 쓰지 않는다.\n확인할 것을 억지로 세 개에 맞추지 않는다.\n이모지와 해시태그를 쓰지 않는다.\n쉬운 말로 짧게 쓴다.\n\n정보가 부족하면 한 번에 하나만 묻는다."}
+function talk(){return "아래는 내가 직접 쓴 글이다. 말투만 따라 하고 내용은 글에 쓰지 않는다.\n\n"+g("talk","질문 6번에 세 문장을 적어 주세요")+"\n"}
+function tone(){return "아래 글을 내 말투로 고쳐 줘.\n\n[내가 쓴 글 세 문장]\n"+g("talk","여기에 붙이기")+"\n\n[고칠 글]\n(여기에 붙이기)\n\n먼저 내가 쓴 글에서 문장 길이와 자주 쓰는 말,\n끝맺는 방식을 찾아 줘.\n그다음 이렇게 고쳐 줘.\n\n뜻과 숫자는 바꾸지 마.\n내가 안 겪은 일은 넣지 마.\n첫 문장에 장면을 보여 줘.\n같은 말끝이 세 번 이어지면 하나는 바꿔 줘.\n항목을 억지로 셋에 맞추지 마.\n아니라를 넣은 대조 문장은 한 번까지만.\n이모지, 긴 줄표, 가운뎃점은 빼 줘.\n마지막 교훈 문장도 빼고\n고친 글만 보여 줘."}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function pageHTML(test){var n=esc(g("name","이름")),w=esc(g("who","돕는 사람"));
+return '<!doctype html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex">\n<title>'+n+'</title>\n<style>\nbody{margin:0;background:#fff;color:#16282b;font:18px/1.7 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all}\nheader{background:#191f28;color:#fff;padding:72px 24px 56px}\nheader div,main{max-width:620px;margin:auto}\nh1{font-size:44px;line-height:1.2;margin:0 0 12px}\nheader p{font-size:22px;margin:0}\nmain{padding:44px 24px 80px}\nh2{font-size:18px;margin:34px 0 4px;color:#191f28}\nmain p{font-size:21px;margin:0}\n</style>\n</head>\n<body>\n<header><div>\n<h1>'+n+'</h1>\n<p>'+(test?'연습 중인 페이지입니다.':w+'의 이야기를 씁니다.')+'</p>\n</div></header>\n'+(test?'':'<main>\n<h2>함께 생각하는 걱정</h2>\n<p>'+esc(g("worry","걱정"))+'</p>\n<h2>전에 한 일</h2>\n<p>'+esc(g("job","경력"))+'</p>\n<h2>그래서 잘 아는 것</h2>\n<p>'+esc(g("know","잘 아는 것"))+'</p>\n</main>\n')+'</body>\n</html>\n'}
+function design(){return "내 소개 페이지를 HTML 파일 하나로 고쳐 줘.\n\n[지금 페이지]\n"+pageHTML()+"\n[내 경력] "+g("job","경력")+"\n[보는 사람] "+g("who","돕는 사람")+"\n\n만들기 전에 속으로 계획을 세워 줘.\n내 경력에서 나온 색 네 개, 글꼴 하나나 둘,\n배치 한 가지를 정하고\n누가 시켜도 나올 흔한 모양이면 바꿔.\n\n눈에 남는 것은 하나만 두고 나머지는 조용하게 해.\n첫 화면에는 나를 가장 잘 보여 주는 것을 놓아 줘.\n\n이것은 쓰지 마.\n크림색 바탕에 명조 제목과 벽돌색, 검은 바탕에 형광색,\n신문 같은 가는 줄, 똑같은 둥근 상자와 회색 그림자,\n장식용 그라데이션, 제목 위 작은 글자,\n제목 한 단어만 색칠, 순서가 아닌 번호,\n가운뎃점으로 이은 글, 화살표 붙인 단추, 이모지,\n화면을 내릴 때 떠오르는 효과.\n\n글은 지금 있는 것만 쓰고 장식 문구를 더하지 마.\n휴대폰에서 읽기 편하게 하고\n글자와 바탕의 대비를 충분히 줘.\n회사 이름, 보험, 상담 단추는 넣지 마.\n없는 경력과 후기를 만들지 마.\n완성된 전체 HTML만 보여 줘."}
+function draw(){
+$("setB").textContent=setup();$("talkB").textContent=talk();$("p5").textContent=tone();$("p6").textContent=design();$("pv").srcdoc=pageHTML();
+var id=(A.gid||"").trim(),ok=/^[A-Za-z0-9][A-Za-z0-9-]*$/.test(id),u={g2:"https://github.com/"+id+"/profile/upload/main",g3:"https://github.com/"+id+"/profile/settings/pages",g4:"https://"+id.toLowerCase()+".github.io/profile/"};
+for(var k in u){if(ok){$(k).href=u[k];$(k).style.opacity="";$(k).removeAttribute("aria-disabled")}else{$(k).removeAttribute("href");$(k).style.opacity=".45";$(k).setAttribute("aria-disabled","true")}}
+$("gurl").textContent=ok?u.g4:"앞 장에 아이디를 적으면 주소가 나옵니다."}
+$("gid").addEventListener("input",function(){A.gid=this.value;save()});
+["g2","g3","g4"].forEach(function(k){$(k).addEventListener("click",function(e){if(!this.getAttribute("href")){e.preventDefault();toast("이메일 말고 영문 아이디를 여기에 적어 주세요");location.hash=$("gid").closest("section").id}})});
+$("fill").onclick=function(){Q.forEach(function(q){if(!v(q[0]))A[q[0]]=q[2]});load();save()};
+$("exp").onclick=function(){copy(JSON.stringify(A))};
+$("imp").onclick=function(){try{var o=JSON.parse($("impT").value),n={};Q.map(function(q){return q[0]}).concat("gid").forEach(function(k){if(typeof o[k]==="string")n[k]=o[k]});A=n;load();save();toast("불러왔습니다")}catch(e){toast("복사한 글 전체를 다시 붙여 주세요")}};
+function down(t,n){var b=new Blob([t],{type:(n?"text/plain":"text/html")+";charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=n||"index.html";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)}
+function need(ks){var m=Q.filter(function(q){return ks.indexOf(q[0])>=0&&(!v(q[0])||v(q[0])===q[2])});if(m.length){toast("질문 "+m.map(function(q){return Q.indexOf(q)+1}).join(", ")+"번을 내 답으로 바꿔 주세요");return false}return true}
+$("dl").onclick=function(){if(need(["name"]))down(pageHTML(true))};
+$("dl2").onclick=function(){if(need(["who","worry","job","know","name"]))down(pageHTML())};
+$("dlt").onclick=function(){if(need(["talk"]))down(talk().replace(/\n/g,"\r\n"),"내말투.txt")};
+$("clr").onclick=function(){if(this.dataset.s){A={};load();save();delete this.dataset.s;this.textContent="내 답 모두 지우기";toast("지웠습니다")}else{this.dataset.s=1;this.textContent="한 번 더 누르면 지워집니다"}};
+document.querySelectorAll("[data-copy]").forEach(function(b){b.onclick=function(){var k=b.dataset.copy,m=Q.filter(function(q){return !v(q[0])&&(k==="setB"?q[0]!=="talk":k==="talkB"||k==="p5"?q[0]==="talk":false)});if(m.length){toast("질문 "+m.map(function(q){return Q.indexOf(q)+1}).join(", ")+"번을 먼저 적어 주세요");return}copy($(k).textContent)}});
+[["나는 어린 자녀를 둔 부부를 돕는다","지침","r"],["내가 전에 쓴 글 세 편","파일","f"],["오늘 올릴 글의 첫 줄 다섯 개 써 줘","채팅창","c"],["상품 이름과 연락처는 쓰지 마","지침","r"],["두 번째 문장만 짧게 고쳐 줘","채팅창","c"],["고객 증권 사진","넣지 않습니다",""]].forEach(function(x){var d=document.createElement("div"),s=document.createElement("span"),b=document.createElement("button");s.textContent=x[0];b.className="q";b.textContent="확인";b.onclick=function(){b.textContent=x[1];b.className="a"};d.appendChild(s);d.appendChild(b);$("quiz").appendChild(d)});
+var S=[].slice.call(document.querySelectorAll("section")),cur=0,wide=matchMedia("(min-width:901px)"),toc=$("toc");
+S.forEach(function(s,i){s.id="p"+"-"+(i+1);var a=document.createElement("a");a.href="#"+s.id;a.textContent=(i+1)+". "+s.dataset.n;a.onclick=function(){toc.className=""};toc.querySelector("div").appendChild(a)});
+function fit(){document.documentElement.style.setProperty("--z",wide.matches?Math.min(innerWidth/1600,innerHeight/900):1)}
+addEventListener("resize",fit);fit();
+var pk=$("pk"),bt;document.querySelectorAll("[data-peek]").forEach(function(x){x.onclick=function(){pk.querySelector("pre").textContent=$(x.dataset.peek).textContent;pk.className="on"}});$("pkX").onclick=function(){pk.className=""};
+addEventListener("mousemove",function(){$("bar").className="show";clearTimeout(bt);bt=setTimeout(function(){$("bar").className=""},1800)});
+function show(){pk.className="";var m=/^#p-(\d+)$/.exec(location.hash);cur=m?Math.min(S.length-1,Math.max(0,m[1]-1)):0;S.forEach(function(s,i){s.classList.toggle("on",i===cur)});$("no").textContent=(cur+1)+" / "+S.length;}
+function go(n){var k=Math.min(S.length-1,Math.max(0,cur+n));if(k!==cur){location.hash="p-"+(k+1);show()}}
+$("nx").onclick=function(){go(1);this.blur()};$("pv0").onclick=function(){go(-1);this.blur()};
+$("tocB").onclick=function(){toc.className="on"};$("tocX").onclick=function(){toc.className=""};
+function full(){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){toast("키보드 F11을 눌러 주세요")});else toast("키보드 F11을 눌러 주세요")}
+$("fs").onclick=function(){full();this.blur()};
+document.addEventListener("fullscreenchange",function(){$("fs").textContent=document.fullscreenElement?"전체화면 끝내기":"전체화면"});
+addEventListener("keydown",function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==="Escape"){toc.className="";pk.className=""}if(toc.className||pk.className)return;if(!wide.matches)return;var b=/BUTTON|A|SUMMARY/.test(e.target.tagName);if(e.key==="ArrowRight"||e.key==="PageDown"||(e.key===" "&&!b)){e.preventDefault();go(1)}else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();go(-1)}else if(e.key.toLowerCase()==="f")full()});
+addEventListener("hashchange",show);load();draw();show();
+})();
+</script>
+</body>
+</html>
