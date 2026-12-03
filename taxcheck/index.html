@@ -275,6 +275,9 @@ tr.t td{border-top:1.5px solid var(--ink);font-weight:800}
   <div class="q"><span class="lb">세대에 이 집 한 채뿐입니까</span><div class="seg" data-seg="c_one"><button type="button" data-v="1">예</button><button type="button" data-v="0">아니요</button></div></div>
   <div class="q" data-show="c_one:1"><label for="c_live">그 집에 사신 기간</label><div class="amt"><input id="c_live" data-k="c_live" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 8"><span>년</span></div></div>
   <div class="q" data-show="c_one:1"><span class="lb">사실 때 조정대상지역이었습니까<span class="h">예이면 2년 이상 사셔야 비과세입니다.</span></span><div class="seg" data-seg="c_adjbuy"><button type="button" data-v="0">아니요</button><button type="button" data-v="1">예</button></div></div>
+  <div class="q" data-show="c_one:1"><span class="lb">잔금 받는 해<span class="h">등기를 먼저 넘기시면 등기한 해로 봅니다. (12월 2일 국회 통과, 공포 전)</span></span><div class="seg" data-seg="c_yr"><button type="button" data-v="2027">2027년 안에</button><button type="button" data-v="2028">2028년</button><button type="button" data-v="2029">2029년부터</button></div></div>
+  <div class="q" data-show="c_one:1;c_yr:2028|2029"><label for="c_away">전근이나 치료로 떠나 계셨던 기간<span class="h">1년 이상 사시다가 전근이나 1년 이상 치료로 다른 시나 군으로 옮기신 경우, 4년까지 사신 기간에 더해 드립니다. 세부 요건은 시행령 나오기 전입니다.</span></label><div class="amt"><input id="c_away" data-k="c_away" type="number" inputmode="numeric" min="0" step="1" placeholder="없으면 비워 두세요"><span>년</span></div></div>
+  <div class="q" data-show="c_one:1;c_yr:2028|2029"><label for="c_build">재건축 공사로 못 사신 기간<span class="h">재개발, 리모델링도 같고, 절반을 사신 기간에 더해 드립니다.</span></label><div class="amt"><input id="c_build" data-k="c_build" type="number" inputmode="numeric" min="0" step="1" placeholder="없으면 비워 두세요"><span>년</span></div></div>
   <div class="q" data-show="c_one:0"><span class="lb">다주택 중과<span class="h">조정대상지역 주택이면 주택 수에 따라 세율이 올라갑니다.</span></span><div class="seg" data-seg="c_sur"><button type="button" data-v="0">해당 없음</button><button type="button" data-v=".2">2주택</button><button type="button" data-v=".3">3주택 이상</button></div></div>
 </div>
 <div class="card" data-show="c_kind:land">
@@ -413,7 +416,9 @@ tr.t td{border-top:1.5px solid var(--ink);font-weight:800}
   <div class="q"><label for="b_age">대표님 나이<span class="h">증여특례는 60세 이상 부모님이 주실 때 됩니다</span></label><div class="amt"><input id="b_age" data-k="b_age" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 65"><span>세</span></div></div>
   <div class="q"><span class="lb">상장 여부</span><div class="seg" data-seg="c_listed"><button type="button" data-v="n">비상장</button><button type="button" data-v="y">상장</button></div></div>
   <div class="q"><span class="lb">회사를 이을 자녀</span><div class="seg list" data-seg="c_heir"><button type="button" data-v="y">자녀나 그 배우자가 2년 넘게 회사에서 일하고 있습니다</button><button type="button" data-v="s">일한 지 2년이 안 됐거나 들어올 예정입니다</button><button type="button" data-v="n">이을 사람이 없습니다</button></div></div>
-  <div class="q"><label for="c_k">회사 자산 중 사업과 관계없는 자산 비율<span class="h">임대 부동산 · 사업과 무관한 예금 · 주식처럼 회사 사업에 쓰지 않는 자산. 이 몫은 특례와 공제를 받지 못합니다.</span></label><div class="amt"><input id="c_k" data-k="c_k" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="예: 10"><span>%</span></div></div>
+  <div class="q"><span class="lb">회사 업종이 공제 대상에 드는지<span class="h">2027년 7월부터는 세세분류 737개 업종만 대상입니다. 마트, 버스와 택시, 주차장, 창고, 약국은 빠지고, 병원과 의원은 분만, 소아, 응급 같은 필수의료일 때만 듭니다. 백년소상공인, 명문장수기업이면 업종 요건은 채웁니다.</span></span><div class="seg" data-seg="c_ind"><button type="button" data-v="y">든다</button><button type="button" data-v="n">안 든다</button><button type="button" data-v="m">잘 모르겠다</button></div></div>
+  <div class="q"><span class="lb">특허, 영업비밀, 숙련기술 같은 회사만의 기술<span class="h">2027년 7월부터는 이런 기술이나 경영 노하우를 위원회에서 인정받아야 공제와 특례를 받습니다. 남에게 받은 기술로 하는 사업(프랜차이즈 등)은 안 됩니다.</span></span><div class="seg" data-seg="c_tech"><button type="button" data-v="y">있다</button><button type="button" data-v="n">없다</button><button type="button" data-v="m">잘 모르겠다</button></div></div>
+  <div class="q"><span class="lb">회사 재산 중 사업에 안 쓰는 재산의 비중 <b id="c_k_v">0</b>%<span class="h">이런 것이 사업에 안 쓰는 재산입니다. 대략 몇 % 쯤인지 끌어서 맞춰 주세요.<br>세를 놓은 건물이나 땅, 비어 있는 땅<br>회사 돈으로 산 주식, 펀드, 채권<br>당장 쓸 일 없이 쌓아 둔 예금과 적금<br>대표님이나 가족에게 빌려준 돈(가지급금)<br>회사 명의 골프 회원권, 콘도 회원권, 업무에 안 쓰는 차<br>이 몫은 특례와 공제를 받지 못하고 일반 증여로 계산됩니다.</span></span><input id="c_k" data-k="c_k" type="range" min="0" max="100" step="5" value="0" style="width:100%" oninput="document.getElementById('c_k_v').textContent=this.value"></div>
   <div class="q"><label for="z_prior">10년 안에 그 자녀에게 이미 주신 재산<span class="h">일반 증여로 넘기는 몫과 합쳐 계산합니다</span></label><div class="amt"><input id="z_prior" data-k="z_prior" type="number" inputmode="decimal" min="0" step="0.1" placeholder="없으면 비워 두세요"><span>억원</span></div></div>
 </div>
 
@@ -750,8 +755,8 @@ var K_CL38 = {cut: 1500e4, sep: .15, yrs: 10, out: .15, wait: 5, lim: 1.2};
 var KEY = 'taxcheck-v1';
 var V = {i_sp:'1', i_spmode:'legal', i_grandminor:'0', dis:[],
   g_rel:'kid', g_minor:'0', g_wed:'0', g_type:'cash', g_kind:'home', g_heavy:'0', g_one:'0', g_adjbuy:'0', g_sur:'0',
-  c_kind:'home', c_joint:'0', c_one:'1', c_adjbuy:'0', c_sur:'0', c_vacant:'0', hs:[{owner:'self'}],
-  c_size:'1', c_rer:'lt50', c_rule:'n', r_mult:'2', c_listed:'n', c_heir:'y', z_sp:'1', rp_way:'pen', rp_exec:'n'};
+  c_kind:'home', c_joint:'0', c_one:'1', c_adjbuy:'0', c_yr:'2027', c_sur:'0', c_vacant:'0', hs:[{owner:'self'}],
+  c_size:'1', c_rer:'lt50', c_rule:'n', r_mult:'2', c_listed:'n', c_heir:'y', c_ind:'m', c_tech:'m', z_sp:'1', rp_way:'pen', rp_exec:'n'};
 try{ var s0 = JSON.parse(localStorage.getItem(KEY) || 'null'); if(s0 && typeof s0 === 'object') V = Object.assign(V, s0); }catch(_){}
 function $(id){ return document.getElementById(id); }
 function f(k){ var x = parseFloat(V[k]); return isFinite(x) && x > 0 ? x : 0; }
@@ -858,24 +863,55 @@ function showGift(){
 }
 
 /* ---------- 양도세 · 진단 도구 cgt · cgtOwn 그대로 ---------- */
+/* 1세대 1주택 고가주택 장기보유특별공제 · 2026-12-02 제14차 본회의 원안(대안)가결 소득세법 대안(의안 2223414 · 공포 전)
+   시행 2028-01-01 · 부칙 §11 2028-01-01 전 양도분은 종전 규정(2027년까지는 진단 도구 cgt 그대로) · 양도시기는 잔금일과 등기접수일 중 빠른 날(소득세법 §98 · 소령 §162①2)
+   2028년 거주 연 6%(최대 60%) + 보유 연 2%(최대 20%) · 합산 상한 80% · 공제 한도 20억
+   2029년부터 거주 연 8%(최대 80%)만 · 공제 한도 10억
+   한도는 납세자별 연간 · 주택별 각각이고 지분으로 안분한다(공동명의 한 분 몫 = 한도 × 지분) · 근거 `003. trends/_국회시나리오_261202.md` 0절 ① · 1절
+   부득이 사유 비거주 인정 최대 4년(§95⑥1) · 재건축 재개발 리모델링 공사기간 50%(§95⑧) — 공제율 계산에만 쓰고 2년 거주 요건에는 쓰지 않는다. 더한 뒤 연 단위로 내린다(시나리오 1-4 표와 같다)
+   거주 2년 미만 집의 2028년 이후 공제율은 조문 확인 전이라 계산하지 않는다(시나리오 1절 † 줄) */
+var K_LTD_NEW = {2028:{live:.06, hold:.02, cap:20*E}, 2029:{live:.08, hold:0, cap:10*E}};
+function cgtY(o, yr, share){
+  var N = K_LTD_NEW[yr], r = cgt(o);
+  if(!N || !r || !o.house || !o.one || o.sur > 0 || !(o.gain > 0)) return r;
+  var yrs = o.hold || 0, live = o.live || 0, ly = o.ltdHold != null ? o.ltdHold : yrs;
+  if(live < 2 && ly >= 3 && r.tax > 0) return {pend:true, tax:null, note:'2년 못 사신 집', ltd:null};   /* 보류는 거주 2년 미만 + 보유 3년 이상으로 공제가 걸리는 경우만. 보유 3년 미만은 공제 0%라 정상 계산(연구소-검증 12-02) */
+  if(!(yrs >= 2 && (!o.adjBuy || live >= 2)) || o.price <= LAW.homeHigh) return r;   /* 비과세이거나 1세대 1주택 과세 요건이 아니면 종전 계산 그대로 */
+  var lv = Math.min(Math.floor(live + Math.min(o.away || 0, 4) + (o.build || 0)*.5), 10);
+  var ltd = ly >= 3 ? Math.min(lv*N.live + Math.min(Math.floor(ly), 10)*N.hold, .8) : 0;
+  var taxable = o.gain*(o.price - LAW.homeHigh)/o.price, cap = N.cap*(share || 1);
+  var ded = Math.min(taxable*ltd, cap), base = Math.max(taxable - ded - LAW.cgtBase, 0);
+  return {tax:incTax(base)*1.1, note:'12억 초과분만 과세', ltd:ltd, base:base, ded:ded, capHit:taxable*ltd > cap, cap:cap, lv:lv, yr:yr};
+}
+function cgtOwnY(o, joint, yr){
+  if(!joint || !(o.gain > 0)) return cgtY(o, yr, 1);
+  var h2 = cgtY(Object.assign({}, o, {gain:o.gain/2}), yr, .5);
+  return h2 && (h2.pend ? h2 : Object.assign({}, h2, {tax:h2.tax*2, joint:true}));
+}
 function calcCgt(){
   var price = f('c_price')*E; if(!(price > 0) || !given('c_buy') || !given('c_hold')) return null;
-  var isH = V.c_kind === 'home', one = isH && V.c_one === '1';
-  var o = {gain:price - f('c_buy')*E - f('c_cost')*E, price:price, hold:f('c_hold'), ltdHold:f('c_hold'), live:one ? f('c_live') : 0, house:isH, one:one, sur:isH && !one ? parseFloat(V.c_sur) || 0 : 0, nonbiz:V.c_kind === 'land' && V.c_vacant === '1', adjBuy:one && V.c_adjbuy === '1'};
-  var r = V.c_joint === '1' ? cgtOwn(o, {owner:'joint'}) : cgt(o);
-  return r && {r:r, o:o, price:price};
+  var isH = V.c_kind === 'home', one = isH && V.c_one === '1', yr = one ? parseInt(V.c_yr, 10) || 2027 : 2027;
+  var o = {gain:price - f('c_buy')*E - f('c_cost')*E, price:price, hold:f('c_hold'), ltdHold:f('c_hold'), live:one ? f('c_live') : 0, house:isH, one:one, sur:isH && !one ? parseFloat(V.c_sur) || 0 : 0, nonbiz:V.c_kind === 'land' && V.c_vacant === '1', adjBuy:one && V.c_adjbuy === '1', away:one && yr >= 2028 ? f('c_away') : 0, build:one && yr >= 2028 ? f('c_build') : 0};
+  var r = cgtOwnY(o, V.c_joint === '1', yr);
+  return r && {r:r, o:o, price:price, yr:yr, pend:!!r.pend};
 }
+var YR_NM = {2027:'2027년 안에 잔금', 2028:'2028년 잔금', 2029:'2029년부터 잔금'};
 function showCgt(){
   var c = calcCgt(), el = $('r-cgt');
   if(!c){ el.innerHTML = '<p class="empty">파는 가격 · 사신 가격 · 가지고 계신 기간을 넣으시면 여기에 바로 나옵니다.</p>'; return; }
+  if(c.pend){ el.innerHTML = '<p class="empty">사신 기간이 2년이 안 되는 집을 3년 넘게 가지고 계시다가 2028년 이후에 파시면 공제율이 아직 확정 전입니다. 상담 신청 남겨 주시면 따로 계산해 드리겠습니다.</p>'; return; }
   var r = c.r, h = big([['양도세<small>지방소득세 포함</small>', won(r.tax), 1], ['세금 내고 남는 차익', won(Math.max(c.o.gain - r.tax, 0))]]);
   var L = [['양도차익', '파는 가격 − 사신 가격 − 비용', won(c.o.gain)]];
   if(r.note) L.push(['적용', r.note, '']);
-  L.push(['장기보유특별공제', '', pct(r.ltd || 0)]);
+  if(r.yr) L.push(['장기보유특별공제', YR_NM[r.yr] + ', 사신 기간 ' + r.lv + '년으로 계산' + (r.yr === 2028 ? ', 보유 1년에 2% 거주 1년에 6%' : ', 거주 1년에 8%') + (r.capHit ? ', ' + (r.joint ? '한 분 ' : '') + won(r.cap) + '까지만 공제' : ''), pct(r.ltd)]);
+  else L.push(['장기보유특별공제', c.o.one && c.yr === 2027 ? YR_NM[2027] + ', 지금 법' : '', pct(r.ltd || 0)]);
   if(r.joint) L.push(['공동명의', '두 분이 절반씩 따로 계산해 합쳤습니다', '']);
   L.push(['과세표준' + (r.joint ? ' (한 분)' : ''), '기본공제 250만원 뺀 금액', won(r.base || 0)], ['양도세', '6% ~ 45%' + (c.o.sur ? ' + 중과 ' + Math.round(c.o.sur*100) + '%포인트' : '') + (c.o.nonbiz ? ' + 10%포인트' : '') + ' · 지방소득세 10% 포함', won(r.tax), 1]);
   h += '<details open><summary>양도세 계산 보기</summary>' + rows(L) + '</details>';
-  h += '<div class="note"><p>파신 달의 말일부터 2개월 안에 예정신고를 합니다. 보유 1년 미만 · 2년 미만은 높은 단기 세율과 비교해 큰 쪽으로 계산했습니다. 등록 임대주택 · 상속주택 · 일시적 2주택 특례는 이 계산에 없습니다.</p></div>';
+  h += '<div class="note"><p>파신 달의 말일부터 2개월 안에 예정신고를 합니다. 보유 1년 미만 · 2년 미만은 높은 단기 세율과 비교해 큰 쪽으로 계산했습니다. 등록 임대주택 · 상속주택 · 일시적 2주택 특례는 이 계산에 없습니다.</p>' +
+    (c.o.one && c.o.house ? '<p>2028년 잔금부터 공제가 달라집니다. 2028년은 보유 1년에 2%, 거주 1년에 6%(합쳐 최대 80%, 20억원까지), 2029년부터는 거주 1년에 8%만 봅니다(10억원까지). 공동명의면 한도를 두 분이 나눠 씁니다. 12월 2일 국회 통과, 공포 전이라 시행령에서 달라질 수 있습니다.</p>' : '') +
+    (c.o.one && c.o.house && c.o.live >= 10 && c.price <= 30*E && r.tax > 0 ? '<p>10년 이상 사신 집은 2027년 잔금부터 기본공제가 2,500만원으로 오르는 안이 있어 확인 중입니다. 이 금액은 오르기 전 250만원 기준입니다.</p>' : '') +
+    (c.yr >= 2028 || !c.o.one ? '<p>다주택 중과와 비사업용 토지 세율은 개정 전 기준으로 계산했습니다.</p>' : '') + '</div>';
   el.innerHTML = h;
 }
 
@@ -1007,21 +1043,30 @@ function showRp(){
 }
 
 /* ---------- 가업승계 · 진단 도구 corpCalc 의 증여특례(sp) · 일반 증여(gen) · 가업상속공제 한도(lim) · 요건(eligible · inhOk)과 inherit 의 bizDed 를 그대로 쓴다 ---------- */
+/* 가업상속공제 · 2026-12-02 제14차 본회의 원안(대안)가결 상증법 대안(의안 2223416 · 공포 전) §18의2 · 시행 2027-07-01 상속개시분부터(부칙 §1 1호 · §2②)
+   경영 20년 이상 · 한도 경영연수 × 20억원(최대 1,000억원 · 50년 이상) · 사후관리 10년, 경영 20~30년은 30년 − 경영연수를 더한다 · 근거 `003. trends/_국회시나리오_261202.md` 0절 ⑤
+   증여특례(조특법 대안 2223419 §30의6)는 2027-07-01 이후 증여분부터 가업 정의가 상증법 §18의2①1호(경영 20년 · 별표 업종 · 위원회 전문기술 인정)로 바뀌고 한도 경영연수 × 20억원(최대 1,000억원) · 사후관리 10년 · 10억 공제와 10%/20% 세율은 그대로. 6월 30일까지는 corpCalc 의 eligible · sp(종전) 그대로
+   업종 · 전문기술은 상증법 대안 §18의2①1호다목 · 라목 · 별표(737개) · 공시 ⑭⑮ · 과태료 §87(5천만원 이하) · 연구소-검증 2026-12-03 원문 대조 */
+var K_BIZ_NEW = {minY:20, perY:20*E, cap:1000*E, post:10, postTo:30};
+function bizNew(c){ var y = Math.floor(c.years || 0), ok = y >= K_BIZ_NEW.minY && V.c_ind !== 'n' && V.c_tech !== 'n' && c.size !== '0' && c.heir !== 'n' && c.share >= (V.c_listed === 'y' ? .2 : .4);
+  return {ok:ok, lim:y >= K_BIZ_NEW.minY ? Math.min(y*K_BIZ_NEW.perY, K_BIZ_NEW.cap) : 0, post:K_BIZ_NEW.post + Math.max(K_BIZ_NEW.postTo - y, 0), y:y}; }
 function calcBiz(){
   var c = calcStock(); if(!c || !(c.S > 0)) return null;
+  var nw = bizNew(c);
   var k = given('c_k') ? Math.min(f('c_k'), 100)/100 : 0, sp = V.z_sp === '1', kids = Math.max(Math.round(f('z_kids')), 0), other = f('z_other')*E;
   var base = {sp:sp, n:kids, re:0, fin:0, finNet:0, etc:other + c.Sdeath, debt:0, prior:0, priorTax:0, priorBase:0, priorSp:0, minorY:0, old:0, disY:0, house:0, spGet:null};
-  var t0 = inherit(base).t, bd = c.inhOk ? Math.min(c.Sdeath*(1 - k), c.lim) : 0, t1 = bd > 0 ? inherit(Object.assign({}, base, {bizDed:bd})).t : t0;
+  var t0 = inherit(base).t, bd = nw.ok ? Math.min(c.Sdeath*(1 - k), nw.lim) : 0, t1 = bd > 0 ? inherit(Object.assign({}, base, {bizDed:bd})).t : t0;
   var shMin = V.c_listed === 'y' ? .2 : .4;
-  var req = [['대표님 60세 이상', f('b_age') >= 60, '증여특례만'], ['10년 이상 경영', f('c_years') >= 10, '둘 다'], ['중소기업 · 중견기업', V.c_size !== '0', '둘 다'], ['대표님과 가족 지분 ' + Math.round(shMin*100) + '% 이상', f('c_share')/100 >= shMin, '둘 다'], ['회사를 이을 자녀', V.c_heir !== 'n', '둘 다']];
-  return {c:c, k:k, t0:t0, t1:t1, bd:bd, req:req};
+  var req = [['대표님 60세 이상', f('b_age') >= 60, '증여특례만'], ['10년 이상 경영', f('c_years') >= 10, '6월 30일까지 증여특례'], ['20년 이상 경영', nw.y >= K_BIZ_NEW.minY, '7월 이후 공제와 특례'], ['공제 대상 업종', V.c_ind !== 'n', '7월 이후 공제와 특례', V.c_ind === 'm'], ['전문 기술 인정', V.c_tech !== 'n', '7월 이후 공제와 특례', V.c_tech === 'm'], ['중소기업 · 중견기업', V.c_size !== '0', '둘 다'], ['대표님과 가족 지분 ' + Math.round(shMin*100) + '% 이상', f('c_share')/100 >= shMin, '둘 다'], ['회사를 이을 자녀', V.c_heir !== 'n', '둘 다']];
+  var ok7 = c.eligible && nw.y >= K_BIZ_NEW.minY && V.c_ind !== 'n' && V.c_tech !== 'n';
+  return {c:c, k:k, t0:t0, t1:t1, bd:bd, req:req, ok:nw.ok, lim:nw.lim, post:nw.post, ok7:ok7};
 }
 function showBiz(){
   var b = calcBiz(), el = $('r-biz'); $('bizNeed').hidden = !!b;
   if(!b){ el.innerHTML = '<p class="empty">비상장주식 평가에서 자본총계 · 순이익 · 대표님 지분을 넣으시면 여기에 바로 나옵니다.</p>'; return; }
-  var c = b.c, h = big([['지금 일반 증여로 넘기면<small>대표님 지분 ' + won(c.S) + ' · 성년 자녀 한 명</small>', won(c.gen)], ['증여세 과세특례로 넘기면<small>10억원 공제 뒤 10% · 120억원 넘는 몫 20%' + (b.k > 0 ? ' · 사업과 무관한 자산 몫은 일반 증여' : '') + '</small>', c.eligible ? won(c.sp) : '요건 미충족'], ['상속 때 가업상속공제 없이<small>회사 말고 남기실 재산 포함</small>', won(b.t0)], ['가업상속공제를 받으면<small>공제 ' + won(b.bd) + ' · 한도 ' + won(c.lim) + '</small>', c.inhOk ? won(b.t1) : '요건 미충족', 1]]);
-  h += '<details open><summary>요건 보기</summary>' + rows(b.req.map(function(r){ return [r[0], r[2], r[1] ? '<span class="ok">충족</span>' : '<span class="no">미충족</span>']; })) + '</details>';
-  h += '<div class="note"><p>회사 업종이 가업상속공제 대상 업종인지도 봐야 합니다. 특례나 공제를 받은 뒤에는 정해진 기간 동안 업종 · 지분 · 고용을 유지해야 하고, 어기면 줄었던 세금을 이자와 함께 다시 냅니다.</p><p>증여특례로 넘긴 주식은 기간과 관계없이 나중 상속 때 상속재산에 다시 더해지고, 그때 낸 증여세를 상속세에서 뺍니다. 상속 계산은 본인 상속만 보고 배우자분 상속은 넣지 않았습니다.</p></div>';
+  var c = b.c, h = big([['지금 일반 증여로 넘기면<small>대표님 지분 ' + won(c.S) + ' · 성년 자녀 한 명</small>', won(c.gen)], ['증여 특례, 2027년 6월 30일까지<small>경영 10년 기준, 10억원 공제 뒤 10%, 120억원 넘는 몫 20%' + (b.k > 0 ? ', 사업에 안 쓰는 재산 몫은 일반 증여' : '') + '</small>', c.eligible ? won(c.sp) : '요건 미충족'], ['증여 특례, 2027년 7월부터<small>경영 20년, 대상 업종, 전문 기술 인정' + (b.ok7 && c.S > b.lim ? ', 한도 ' + won(b.lim) + ' 넘는 몫은 일반 증여' : '') + '</small>', b.ok7 ? won(c.sp) : '요건 미충족'], ['상속 때 가업상속공제 없이<small>회사 말고 남기실 재산 포함</small>', won(b.t0)], ['가업상속공제를 받으면<small>공제 ' + won(b.bd) + ', 한도 ' + won(b.lim) + (b.ok ? ', 지켜야 하는 기간 ' + b.post + '년' : '') + '</small>', b.ok ? won(b.t1) : '요건 미충족', 1]]);
+  h += '<details open><summary>요건 보기</summary>' + rows(b.req.map(function(r){ return [r[0], r[2], r[3] ? '<span class="no">확인 필요</span>' : r[1] ? '<span class="ok">충족</span>' : '<span class="no">미충족</span>']; })) + '</details>';
+  h += '<div class="note"><p>가업상속공제는 12월 2일 국회 통과(공포 전) 개정안대로 2027년 7월 이후 상속으로 계산했습니다. 20년 이상 경영하셔야 하고, 한도는 경영 1년에 20억원씩 최대 1,000억원입니다.</p><p>업종과 전문 기술을 「잘 모르겠다」로 두시면 충족으로 보고 계산했습니다. 2027년 7월부터는 새로 생기는 가업상속공제심사위원회가 이 둘을 심사합니다.</p><p>공제나 특례를 받은 뒤에는 10년 동안 사업용 자산, 지분, 직원 수와 급여를 지켜야 하고, 어기면 줄었던 세금을 이자와 함께 다시 냅니다. 규모가 큰 가업은 그 기간 매년 국세청 홈페이지에 직원 수 등을 공시해야 하고, 시정 요구를 어기면 과태료가 5천만원까지입니다.</p><p>증여특례로 넘긴 주식은 기간과 관계없이 나중 상속 때 상속재산에 다시 더해지고, 그때 낸 증여세를 상속세에서 뺍니다. 상속 계산은 본인 상속만 보고 배우자분 상속은 넣지 않았습니다.</p></div>';
   el.innerHTML = h;
 }
 
@@ -1054,9 +1099,9 @@ function bundle(){
   if(g){ L.push(['증여세', REL_NM[g.rel] + '에게 ' + won(g.val) + ' · 세금 합계 ' + won(g.gift + g.acq + (g.cg ? g.cg.tax : 0))]);
     if(g.re){ var gOne = V.g_kind === 'home' && V.g_one === '1', p = {kind:V.g_kind === 'home' ? (gOne ? 'home' : 'house') : V.g_kind, name:'증여 계산 물건', price:eokS(g.val)}; if(given('g_buy')) p.buy = V.g_buy; if(given('g_hold')) p.hold = V.g_hold; if(gOne && given('g_live')) p.live = V.g_live; if(g.debt > 0) p.loan = eokS(g.debt); if(V.g_kind === 'home' && V.g_heavy === '1') p.adj = 'y'; props.push(p); }   /* 진단 도구 kind — home 거주 주택 · house 기타 주택. 「조정대상지역 다주택」에 예일 때만 adj 를 보낸다(아니요는 조정대상지역이 아닌지 다주택이 아닌지 갈리지 않는다) */
     memo.push('[증여세 계산] ' + REL_NM[g.rel] + (g.minor ? '(미성년)' : '') + '에게 ' + (g.re ? '부동산 ' : '현금 · 주식 ') + won(g.val) + (g.debt > 0 ? ' · 빚 ' + won(g.debt) + ' 같이' : '') + ' → 증여세 ' + won(g.gift) + (g.re ? ' · 취득세 ' + won(g.acq) : '') + (g.cg ? ' · 양도세 ' + won(g.cg.tax) : '')); }
-  if(c){ L.push(['양도세', won(c.price) + '에 팔 때 ' + won(c.r.tax)]);
+  if(c){ L.push(['양도세', won(c.price) + '에 팔 때 ' + (c.pend ? '계산 보류(2년 못 사신 집, 2028년 이후)' : won(c.r.tax)) + (c.o.one ? ', ' + YR_NM[c.yr] : '')]);
     var q = {kind:V.c_kind === 'home' ? (c.o.one ? 'home' : 'house') : V.c_kind, name:'양도 계산 물건', price:eokS(c.price), buy:V.c_buy, hold:V.c_hold, owner:V.c_joint === '1' ? 'joint' : 'self'}; if(given('c_cost')) q.cost = V.c_cost; if(c.o.one){ q.live = V.c_live || '0'; q.adjBuy = V.c_adjbuy === '1' ? 'y' : 'n'; } if(V.c_kind === 'land' && V.c_vacant === '1') q.use = 'vacant'; props.push(q);
-    memo.push('[양도세 계산] ' + won(c.price) + '에 팔 때 양도세 ' + won(c.r.tax) + (c.r.note ? ' (' + c.r.note + ')' : '')); }
+    memo.push('[양도세 계산] ' + won(c.price) + '에 팔 때 양도세 ' + (c.pend ? '계산 보류' : won(c.r.tax)) + (c.r.note ? ' (' + c.r.note + ')' : '') + (c.o.one ? ', ' + YR_NM[c.yr] + (c.yr >= 2028 ? ', 12월 2일 국회 통과(공포 전) 기준, 공제율 ' + (c.pend ? '보류' : pct(c.r.ltd)) + (f('c_away') ? ', 떠나 계셨던 기간 ' + f('c_away') + '년' : '') + (f('c_build') ? ', 공사로 못 사신 기간 ' + f('c_build') + '년' : '') : '') : '')); }
   if(j){ L.push(['종부세', '주택 ' + j.hs.length + '채 · 연 ' + won(j.t)]);
     memo.push('[종부세 계산] 공시가격 ' + j.hs.map(function(p){ return won(p.pub) + '(' + {self:'본인', spouse:'배우자', joint:'공동'}[p.owner] + ')'; }).join(', ') + ' → 연 ' + won(j.t) + ' (공시가격만 있어 진단 도구 부동산 칸에 넣지 않았습니다)'); }
   var st = calcStock(), py = calcPay(), bz = calcBiz(), rp = calcRp();
@@ -1067,8 +1112,8 @@ function bundle(){
     L.push(['급여 및 배당', '급여 ' + won(py.W) + ' · 배당 ' + won(py.D) + ' · 세금 합계 ' + won(py.cur.tot)]);
     memo.push('[급여 및 배당] 회사 이익 ' + won(py.P) + ' · 급여 ' + won(py.W) + ' · 배당 ' + won(py.D) + ' → 법인세 ' + won(py.cur.ct) + ' · 소득세 ' + won(py.cur.pt) + (py.best && py.best.w !== py.W ? ' · 비교 중 가장 적은 것: 급여 ' + won(py.best.w) + ' · 배당 ' + won(py.best.d) + ' 합계 ' + won(py.best.tot) : '')); }
   if(bz){ if(given('b_age')) put('b_age', V.b_age); if(V.z_sp) put('b_sp', V.z_sp); if(given('z_kids')) put('b_kids', V.z_kids);
-    L.push(['가업승계', '일반 증여 ' + won(bz.c.gen) + ' · 특례 ' + (bz.c.eligible ? won(bz.c.sp) : '요건 미충족') + ' · 상속 공제 후 ' + (bz.c.inhOk ? won(bz.t1) : '요건 미충족')]);
-    memo.push('[가업승계] 지분 ' + won(bz.c.S) + ' · 일반 증여세 ' + won(bz.c.gen) + ' · 증여특례 ' + (bz.c.eligible ? won(bz.c.sp) : '요건 미충족') + ' · 상속세 공제 없이 ' + won(bz.t0) + ' / 가업상속공제 후 ' + (bz.c.inhOk ? won(bz.t1) : '요건 미충족') + ' · 회사 밖 재산 ' + won(f('z_other')*E)); }
+    L.push(['가업승계', '일반 증여 ' + won(bz.c.gen) + ' · 특례 ' + (bz.c.eligible ? won(bz.c.sp) : '요건 미충족') + ' · 상속 공제 후 ' + (bz.ok ? won(bz.t1) : '요건 미충족')]);
+    memo.push('[가업승계] 지분 ' + won(bz.c.S) + ' · 일반 증여세 ' + won(bz.c.gen) + ' · 증여특례 ' + (bz.c.eligible ? won(bz.c.sp) : '요건 미충족') + ' · 상속세 공제 없이 ' + won(bz.t0) + ' / 가업상속공제 후(2027년 7월 이후 상속, 12월 2일 국회 통과 기준) ' + (bz.ok ? won(bz.t1) : '요건 미충족') + ' · 회사 밖 재산 ' + won(f('z_other')*E)); }
   if(rp){ put('i_retpay', eokS(rp.A0)); put('i_retyrs', rp.y);   /* 진단 도구 근로자 퇴직금 칸(억원) · 근속 연수 */
     if(rp.ex){ if(!v.c_ret) put('c_ret', eokS(rp.A0)); if(!v.c_sal) put('c_sal', V.r_sal); if(!v.c_years) put('c_years', V.r_years); }   /* 임원이면 진단 도구 회사 칸(대표님 연봉 · 퇴직금 예상액 · 경영 기간)에도. 비상장주식 화면에서 넣은 값이 있으면 그 값을 둔다 */
     L.push(['대표 및 임직원 퇴직금 계산기', won(rp.A0) + (rp.over > 0 ? ' · 한도 안 ' + won(rp.A) + ' · 한도 초과 근로소득세 ' + won(rp.et) : '') + ' · 한 번에 ' + won(rp.lump) + (rp.pen ? ' · 연금 ' + rp.pen.N + '년 ' + won(rp.pen.tot) : '')]);
@@ -1105,7 +1150,7 @@ function render(){
 }
 /* 메인 화면 — 계산한 항목에 결과 한 줄 */
 function badges(){ var a = calcInh(), g = calcGift(), c = calcCgt(), j = calcJb(), s = calcStock(), p = calcPay(), b = calcBiz(), q = calcRp();
-  var B = {inherit:a && won(a.t1 + a.t2), gift:g && won(g.gift + g.acq + (g.cg ? g.cg.tax : 0)), cgt:c && won(c.r.tax), jb:j && '연 ' + won(j.t), stock:s && won(s.share > 0 ? s.S : s.cur.val), pay:p && won(p.cur.tot), biz:b && (b.c.inhOk ? '공제 후 ' + won(b.t1) : '요건 확인'), rp:q && (q.pen ? '연금 ' + q.pen.N + '년 세금 ' + won(q.pen.tot + q.et) : '세금 ' + won(q.lump + q.et))};
+  var B = {inherit:a && won(a.t1 + a.t2), gift:g && won(g.gift + g.acq + (g.cg ? g.cg.tax : 0)), cgt:c && (c.pend ? '보류' : won(c.r.tax)), jb:j && '연 ' + won(j.t), stock:s && won(s.share > 0 ? s.S : s.cur.val), pay:p && won(p.cur.tot), biz:b && (b.ok ? '공제 후 ' + won(b.t1) : '요건 확인'), rp:q && (q.pen ? '연금 ' + q.pen.N + '년 세금 ' + won(q.pen.tot + q.et) : '세금 ' + won(q.lump + q.et))};
   Object.keys(B).forEach(function(k){ var el = $('m-' + k); if(el) el.textContent = B[k] ? '계산함 · ' + B[k] : ''; }); }
 var TABS = ['home', 'inherit', 'gift', 'cgt', 'jb', 'stock', 'pay', 'biz', 'rp', 'send'];
 function route(){ var t = (location.hash || '').slice(1);
@@ -1114,7 +1159,7 @@ function route(){ var t = (location.hash || '').slice(1);
   TABS.forEach(function(x){ $('p-' + x).classList.toggle('on', x === t); });
   $('homeLink').hidden = t === 'home';
   if(t === 'send') showSend(); window.scrollTo(0, 0); }
-function fill(){ document.querySelectorAll('[data-k]').forEach(function(el){ var k = el.dataset.k; if(V[k] == null) return; if(el.type === 'checkbox') el.checked = !!V[k]; else el.value = V[k]; }); }
+function fill(){ document.querySelectorAll('[data-k]').forEach(function(el){ var k = el.dataset.k; if(V[k] == null) return; if(el.type === 'checkbox') el.checked = !!V[k]; else el.value = V[k]; }); var kv = document.getElementById('c_k_v'); if(kv) kv.textContent = V.c_k === 'm' ? 0 : (V.c_k || 0); }
 function save(){ try{ var o = Object.assign({}, V); delete o.ag1; localStorage.setItem(KEY, JSON.stringify(o)); }catch(_){} }
 function setR(path, val){ var p = path.split('.'); V[p[0]][+p[1]][p[2]] = val; }
 document.addEventListener('input', function(ev){ var t = ev.target;
