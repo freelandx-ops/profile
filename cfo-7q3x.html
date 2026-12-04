@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>유영곤 | 당신의 CFO</title>
+<meta name="description" content="클라이언트의 자산을 종합적으로 설계하고 관리합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://freelandx-ops.github.io/profile/">
+<meta property="og:title" content="유영곤 | 당신의 CFO">
+<meta property="og:description" content="클라이언트의 자산을 종합적으로 설계하고 관리합니다.">
+<meta property="og:image" content="https://freelandx-ops.github.io/profile/og-logo-260916c.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="유영곤 | 당신의 CFO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="유영곤 | 당신의 CFO">
+<meta name="twitter:description" content="클라이언트의 자산을 종합적으로 설계하고 관리합니다.">
+<meta name="twitter:image" content="https://freelandx-ops.github.io/profile/og-logo-260916c.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<!--
+  C안. 2026-10-24 스펙(_개편스펙_2026-10-24.md) 기준 제작 [claude-code]. B안은 되돌리기용으로 둔다.
+  구역 다섯: 정체(#top), 담당 업무(#work), 경력과 자격(#about), 레퍼런스와 계산기(#cases, #calc), 문의(#ask).
+  B안에서 빠진 구역과 폼 칸은 스펙 1절 「빼는 것」 목록 그대로다.
+  CSS 변수, 글꼴, 색, 폼 전송 코드는 B안 그대로다. 대외 문안에는 가운뎃점을 쓰지 않는다(2026-10-24 사용자).
+-->
+<style>
+:root{
+  --bg:#FFFFFF; --bg2:#F4F6F9;
+  --ink:#111827; --ink2:#374151; --mut:#6B7280;
+  --line:#E3E6EB; --line2:#EDEFF3;
+  --blue:#1428A0; --blue-d:#0D1B6E; --blue-m:#4B63D8; --blue-l:#A9B6EE; --blue-s:#EEF1FB;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+.nb{white-space:nowrap}
+@media(max-width:359px){.nb{white-space:normal}}
+p,li,blockquote{text-wrap:pretty}
+h1,h2,h3,h4,.lead,.case .tx,.case .res{text-wrap:balance}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;line-height:1.3}
+.btn.pri{background:var(--blue);color:#fff}
+.btn.pri:hover{background:var(--blue-d)}
+.btn.line{background:#fff;color:var(--blue);border-color:var(--blue)}
+.btn.sm{padding:9px 15px;font-size:14px;border-radius:8px}
+
+.bar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.bar .me{text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.bar .me b{font-size:17px;font-weight:700}
+.bar .me small{color:var(--mut);font-size:13px}
+.bar nav{display:none;gap:24px;font-size:14.5px}
+.bar nav a{text-decoration:none;color:var(--ink2)}
+.bar nav a:hover{color:var(--blue)}
+@media(min-width:980px){.bar nav{display:flex}}
+
+/* 정체 */
+.hero{padding-block:44px 52px;background:linear-gradient(180deg,#fff 0%,var(--blue-s) 100%)}
+.hero .grid{display:grid;gap:30px}
+@media(min-width:900px){.hero{padding-block:88px 96px}.hero .grid{grid-template-columns:1.35fr .65fr;align-items:center;gap:56px}}
+.hero h1{font-size:clamp(40px,11vw,64px);line-height:1.15;font-weight:800;letter-spacing:-.04em;margin:0}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .spec{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.hero .spec li{font-size:15px;font-weight:700;color:var(--blue);background:#EEF1FD;border:1px solid #CBD3F7;border-radius:999px;padding:7px 14px;letter-spacing:-.01em}
+.hero .spec .tail{background:none;border:0;padding:0 2px;color:var(--ink);font-weight:700}
+.aff{font-size:13.5px;color:var(--mut);margin:10px 0 0;font-weight:500}
+.hero .lead{font-size:clamp(18px,4.6vw,22px);line-height:1.6;color:var(--ink);font-weight:600;margin:22px 0 0;max-width:30em;letter-spacing:-.02em}
+.hero .quick{margin-top:26px;max-width:540px;background:#fff;border:2px solid var(--blue);border-radius:16px;padding:18px;box-shadow:0 18px 40px -26px rgba(13,27,110,.45)}
+.hero .quick label{display:block;font-size:17px;font-weight:700;margin-bottom:10px}
+.hero .quick .qrow{display:grid;gap:8px}
+.hero .quick input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;color:var(--ink);min-width:0}
+.hero .quick input:focus{outline:2px solid var(--blue-l);outline-offset:1px;border-color:var(--blue)}
+.hero .quick .btn{font-size:16px}
+.form .moved{margin:0;padding:12px 14px;border-radius:10px;background:var(--blue-s);font-size:14.5px;font-weight:600}
+.form .moved[hidden]{display:none}
+.hero .quick p{margin:9px 0 0;font-size:13.5px;color:var(--mut)}
+@media(min-width:560px){.hero .quick .qrow{grid-template-columns:1fr auto}}
+.person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:16px;align-items:center;box-shadow:0 18px 40px -26px rgba(13,27,110,.35)}
+.person .ph{width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:center 18%;flex:0 0 auto}
+.person .nm{font-size:21px;font-weight:700;line-height:1.3}
+.person .ttl{font-size:14px;color:var(--ink2)}
+.person .wm{height:17px;width:auto;filter:brightness(0);opacity:.75;margin-top:10px}
+@media(min-width:900px){.person{flex-direction:column;text-align:center;padding:32px 24px}.person .ph{width:180px;height:180px}.person .wm{margin-inline:auto}}
+
+/* 섹션 */
+.sec{padding-block:60px}
+.sec.gray{background:var(--bg2)}
+@media(min-width:900px){.sec{padding-block:88px}}
+.sec h2{font-size:clamp(25px,6vw,36px);line-height:1.34;font-weight:800;letter-spacing:-.03em;margin:0 0 26px}
+.sec h2::before{content:"";display:block;width:28px;height:3px;background:var(--blue);margin-bottom:18px}
+.subh{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
+
+/* 담당 업무 */
+.work{display:grid;gap:14px}
+@media(min-width:900px){.work{grid-template-columns:repeat(3,1fr);gap:18px}}
+.dept{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dept h3{margin:0;padding:14px 20px;background:var(--blue);color:#fff;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.dept ul{list-style:none;margin:0;padding:6px 20px 10px}
+.dept li{padding:11px 0 11px 16px;border-bottom:1px solid var(--line2);font-size:16px;font-weight:600;color:var(--ink);position:relative}
+.dept li:last-child{border-bottom:0}
+.dlink{display:flex;align-items:center;justify-content:space-between;margin:0 20px 16px;padding:12px 16px;border-radius:10px;background:var(--blue-s);border:1px solid var(--blue-l);color:var(--blue);font-size:15px;font-weight:700;text-decoration:none}
+.dlink:hover{background:#fff;border-color:var(--blue)}
+.dept li::before{content:"";position:absolute;left:0;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--blue-m)}
+
+/* 서비스 영역 (B안 받으시는 것) */
+.get{display:grid;gap:36px;margin-top:8px}
+@media(min-width:900px){.get{grid-template-columns:1fr 1fr;align-items:stretch;gap:40px}}
+.items{display:grid;gap:12px}
+@media(min-width:900px){.items{grid-auto-rows:1fr}}
+.item{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:10px;align-items:center;align-content:start;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+@media(min-width:900px){.item{grid-template-columns:40px 1fr;column-gap:14px;row-gap:4px;align-items:start}.item .n{grid-row:1 / 3;width:40px;height:40px}.item h3,.item p{grid-column:2}}
+.item .n{width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:17px;font-weight:700}
+.item h3{margin:0;font-size:18px;font-weight:700}
+.item p{grid-column:1 / -1;margin:0;color:var(--ink2);font-size:15px}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px 16px;box-shadow:0 26px 50px -30px rgba(13,27,110,.4);display:flex;flex-direction:column}
+.sheet .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--blue);padding-bottom:10px;margin-bottom:4px}
+.sheet .hd b{font-size:18px;font-weight:800}
+.sheet .hd span{font-size:12.5px;color:var(--mut);white-space:nowrap}
+.sheet .row{padding:14px 0;border-bottom:1px dashed var(--line)}
+.sheet .row:last-of-type{border-bottom:0}
+.sheet .k{font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:9px}
+.stack{display:flex;height:14px;border-radius:4px;overflow:hidden}
+.stack i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
+.tchips span{display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:6px;margin:0 6px 6px 0;background:var(--blue-s);color:var(--blue-d)}
+.tl{position:relative;height:44px;margin:4px 8px 0}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl span{position:absolute;top:0;transform:translateX(-50%);font-size:12px;color:var(--ink2);padding-top:22px;white-space:nowrap}
+.tl span::before{content:"";position:absolute;left:50%;top:4px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
+.tl span.hot{color:var(--blue);font-weight:700}
+.tl span.hot::before{background:var(--blue)}
+.order{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.order li{display:flex;align-items:center;gap:10px}
+.order li b{width:20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:11px;flex:0 0 auto}
+.order li i{display:block;height:8px;border-radius:4px;background:var(--line2)}
+.sheet .cap{font-size:12.5px;color:var(--mut);margin:auto 0 0;padding-top:12px}
+
+/* 경력과 자격 */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 28px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center}
+.stat .v{font-size:22px;font-weight:800;color:var(--blue);letter-spacing:-.03em}
+.stat .k{font-size:12px;color:var(--ink2);line-height:1.45;margin-top:2px}
+.about{display:grid;gap:28px}
+@media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:40px;align-items:start}}
+.col{display:grid;gap:24px}
+.col h3{font-size:13px;color:var(--mut);margin:0 0 6px;font-weight:700}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ex{font-size:10.5px;font-weight:700;background:var(--blue);color:#fff;border-radius:4px;padding:1px 6px;margin-left:8px;vertical-align:2px}
+.chips span{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:13.5px;margin:0 6px 8px 0;background:#fff}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.team div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 10px;font-size:14.5px;font-weight:700;color:var(--ink)}
+.small{font-size:14px;color:var(--ink2);margin:10px 0 0}
+.folds{display:grid;gap:10px;margin-top:28px}
+.more{background:#fff;border:1px solid var(--line);border-radius:12px}
+.more > summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;font-size:15px;font-weight:700;color:var(--blue)}
+.more > summary::-webkit-details-marker{display:none}
+.more > summary::after{content:"";width:9px;height:9px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg);margin-top:-4px;transition:transform .2s;flex:0 0 auto}
+.more[open] > summary::after{transform:rotate(-135deg);margin-top:4px}
+.more .mb{padding:0 18px 18px}
+.invest .ih{margin:0 0 14px;font-size:16px;font-weight:600;color:var(--ink)}
+.invest .ih b{color:var(--blue)}
+.invest .ip{display:grid;gap:14px}
+@media(min-width:900px){.invest .ip{grid-template-columns:repeat(3,1fr);gap:20px}}
+.invest .ip b{display:block;font-size:15px;margin-bottom:4px}
+.invest .ip span{display:block;font-size:14px;color:var(--ink2);line-height:1.65}
+
+/* 레퍼런스 */
+.cases{display:grid;gap:12px}
+@media(min-width:900px){.cases{grid-template-columns:repeat(3,1fr)}}
+.case{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.case .tgs{display:flex;gap:6px;flex-wrap:wrap}
+.case .tg{font-size:12px;font-weight:700;color:var(--blue);background:var(--blue-s);border-radius:5px;padding:2px 8px}
+.case .tg.s{color:var(--ink2);background:var(--bg2)}
+.case .who{font-size:17px;font-weight:700;margin:8px 0 12px}
+.case .lab{font-size:12px;color:var(--mut);font-weight:700;margin:0 0 4px;letter-spacing:.02em}
+.case .tx{margin:0 0 14px;font-size:14.5px;color:var(--ink2)}
+.case .res{margin:0;font-size:15px;font-weight:600;color:var(--ink);border-left:3px solid var(--blue);padding-left:10px}
+.case ol{margin:10px 0 0;padding:12px 14px 12px 32px;background:var(--bg2);border-radius:10px;font-size:14px;color:var(--ink);display:grid;gap:6px}
+.case ol li::marker{color:var(--blue);font-weight:700}
+.case ol small{color:var(--mut)}
+.case details.how{margin-top:auto;padding-top:14px}
+.case details.how summary{cursor:pointer;font-size:13.5px;color:var(--blue);font-weight:700;list-style:none}
+.case details.how summary::-webkit-details-marker{display:none}
+/* 좌우 스크롤 한 줄 (사례, 계산기 공용) */
+.rwrap{position:relative}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin-inline:-20px;scroll-padding-inline:20px;scrollbar-width:none;overscroll-behavior-x:contain;align-items:flex-start}
+.rail::-webkit-scrollbar{display:none}
+.rail > *{scroll-snap-align:start;flex:0 0 85%;min-width:0}
+.rail.eq{align-items:stretch}
+@media(min-width:900px){.rail{margin-inline:0;padding-inline:0;scroll-padding-inline:0}.rail > *{flex-basis:calc((100% - 24px) / 3)}}
+.rbtn{display:none}
+@media(min-width:900px){.rbtn{display:grid;place-items:center;position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px -10px rgba(13,27,110,.45);color:var(--blue);font-size:24px;font-weight:700;line-height:1;cursor:pointer;padding:0 0 3px}.rbtn:hover{border-color:var(--blue)}.rbtn.prev{left:-22px}.rbtn.next{right:-22px}.rbtn[disabled]{opacity:.35;cursor:default}}
+.rhint{font-size:13px;color:var(--mut);margin:2px 0 0}
+@media(min-width:900px){.rhint{display:none}}
+
+/* 계산기 */
+.calc{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.calc.main{background:var(--blue-s);border-color:var(--blue-l);padding:22px}
+.calc.main b{font-size:20px}
+.calc b{font-size:17px;line-height:1.4}
+.calc em{font-style:normal;font-size:14px;color:var(--ink2);line-height:1.6}
+.calc .tg{font-size:12px;font-weight:700;color:var(--blue)}
+.calc i{font-style:normal;font-weight:700;font-size:14px;color:var(--blue);margin-top:auto;padding-top:6px}
+.calc:hover{border-color:var(--blue);box-shadow:0 6px 18px -10px rgba(13,27,110,.35)}
+
+/* 문의 */
+.form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+@media(min-width:900px){.form{padding:30px}}
+.fgrid{display:grid;gap:16px}
+@media(min-width:620px){.fgrid .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+.fgrid .two > div + div{margin-top:16px}
+@media(min-width:620px){.fgrid .two > div + div{margin-top:0}}
+.lb{font-size:13.5px;font-weight:700;color:var(--ink2);display:block;margin-bottom:7px}
+.lb em{font-style:normal;color:var(--mut);font-weight:500}
+.lb i{font-style:normal;color:var(--blue)}
+.form input[type=text],.form input[type=tel],.form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:16px;color:var(--ink)}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form textarea:focus{outline:2px solid var(--blue-l);outline-offset:1px;border-color:var(--blue)}
+.consent{font-size:13.5px;color:var(--ink2)}
+.consent label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.consent input{margin-top:5px}
+.consent details{margin:6px 0 0 24px}
+.consent summary{cursor:pointer;color:var(--mut)}
+.consent .body p{margin:4px 0}
+.submit{width:100%;padding:16px;font-size:16px}
+.after{font-size:13.5px;color:var(--mut);text-align:center;margin:0}
+.done{text-align:center;padding:30px 10px}
+.done b{display:block;font-size:21px;margin-bottom:6px}
+.alts{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+@media(min-width:620px){.alts{grid-template-columns:repeat(3,1fr)}}
+.alts a{display:flex;flex-direction:column;gap:4px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:700;transition:border-color .15s,box-shadow .15s}
+.alts small{color:var(--mut);font-size:13px;font-weight:400;line-height:1.55}
+.alts a:hover{border-color:var(--blue);box-shadow:0 6px 18px -10px rgba(13,27,110,.35)}
+.alts .go{margin-top:auto;padding-top:8px;font-size:13.5px;font-weight:700;color:var(--blue)}
+.prep{font-size:13px;color:var(--mut);text-align:center;margin:16px 0 0}
+.prep a{color:var(--ink2);margin:0 6px}
+
+.closing{padding-block:60px;text-align:center;background:var(--blue);color:#fff}
+.closing p{margin:0;font-size:clamp(19px,4.6vw,27px);line-height:1.55;font-weight:700;letter-spacing:-.03em}
+footer{padding-block:30px 110px;font-size:13px;color:var(--mut);text-align:center;line-height:1.9;background:var(--bg2)}
+footer .sns{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-bottom:12px}
+footer .sns a{text-decoration:none;color:var(--ink2);font-weight:600}
+footer .lk{display:block;margin-top:10px;font-size:12px;opacity:.55}
+footer .lk a{color:inherit;text-decoration:none;margin:0 6px}
+
+/* 고정 바 */
+.stick{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;border-radius:14px;padding:15px 18px;font-size:16px;font-weight:700;text-decoration:none;box-shadow:0 14px 34px -12px rgba(13,27,110,.55);transform:translateY(160%);transition:transform .25s ease}
+.stick.show{transform:none}
+@media(min-width:900px){.stick{left:auto;right:24px;bottom:24px;min-width:240px}}
+</style>
+<!-- GA4 카운터. 측정 ID는 A안, B안과 같다. 이벤트: page_view, section_view, form_view, form_start, form_submit, contact_click, cta_click, case_open, tool_click, legacy_hash -->
+<script>
+  window.GA_ID = 'G-T6XKFHRGKC';
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if(window.GA_ID && /^G-[A-Z0-9]{6,}$/.test(window.GA_ID)){
+    var _g = document.createElement('script'); _g.async = true;
+    _g.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
+    document.head.appendChild(_g);
+    gtag('js', new Date());
+    gtag('config', window.GA_ID, { anonymize_ip: true });
+  }
+  window.track = function(name, params){ try{ gtag('event', name, params || {}); }catch(e){} };
+</script>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <a class="me" href="#top"><b>유영곤</b><small>당신의 CFO</small></a>
+  <nav><a href="#about">경력과 자격</a><a href="#work">상담 영역</a><a href="#service">진행 방식</a><a href="#cases">레퍼런스</a><a href="#calc">계산기</a><a href="#ask">문의</a></nav>
+  <a class="btn pri sm" href="#ask">문의하기</a>
+</div></div>
+
+<!-- 1. 정체 -->
+<header class="hero" id="top"><div class="wrap grid">
+  <div>
+    <h1><em>당신의 CFO</em></h1>
+    <p class="aff">삼성생명, 삼성화재, 삼성증권</p>
+    <p class="lead"><span class="nb">경험을 기반으로 업계 전문가들과</span><br><span class="nb">클라이언트의 자산 문제를 해결합니다.</span></p>
+    <ul class="spec" aria-label="담당 분야">
+      <li>세금</li><li>주식</li><li>부동산</li><li>보험</li><li>상속증여</li>
+    </ul>
+    <form class="quick" id="quick">
+      <label for="qMsg">지금 고민 한 줄 남겨 주세요</label>
+      <div class="qrow"><input id="qMsg" type="text" placeholder="예) 집을 언제 팔지 고민입니다" maxlength="200" autocomplete="off"><button class="btn pri" type="submit">문의하기</button></div>
+      <p>다음 칸에서 이름과 연락처를 남기시면 유영곤이 직접 연락드립니다.</p>
+    </form>
+  </div>
+  <div class="person">
+    <img class="ph" src="개인프로필 사진/개인프로필_사진_로고제거.jpg" alt="유영곤 사진">
+    <div>
+      <div class="nm">유영곤</div>
+      <div class="ttl">당신의 CFO</div>
+      <img class="wm" src="samsung-financial-networks.png" alt="Samsung Financial Networks">
+    </div>
+  </div>
+</div></header>
+
+<!-- 2. 경력과 자격 (2026-11-07 사용자 「경력을 위로 올리고 그 다음에 서비스 영역」) (B안 #about 내용. 서술 문장은 뺐다) -->
+<section class="sec" id="about"><div class="wrap">
+  <h2>경력과 자격</h2>
+  <div class="stats">
+    <div class="stat"><div class="v">3회</div><div class="k">창업과 엑싯</div></div>
+    <div class="stat"><div class="v">500억+</div><div class="k">누적 투자유치</div></div>
+    <div class="stat"><div class="v">4위</div><div class="k">키움증권 영웅전<br><span class="nb">1억리그</span></div></div>
+  </div>
+  <div class="about">
+    <div class="col">
+      <div><h3>경력</h3><ul>
+        <li>WATT 사업부 파트장<span class="ex">EXIT</span></li>
+        <li>팩앤폴드 대표<span class="ex">EXIT</span></li>
+        <li>GE엔터테인먼트 공동대표<span class="ex">EXIT</span></li>
+        <li>라우드커뮤니케이션 사업부 부장</li>
+        <li>엔씨소프트 마케팅팀</li>
+      </ul></div>
+      <div><h3>현재</h3><ul>
+        <li>삼성생명 GFC 생명보험설계사</li>
+        <li>삼성화재 손해보험설계사</li>
+        <li>삼성증권 투자권유대행인</li>
+      </ul></div>
+    </div>
+    <div class="col">
+      <div><h3>자격</h3><div class="chips">
+        <span>증권투자권유대행인</span><span>변액보험판매관리사</span><span>생명보험설계사</span><span>손해보험설계사</span><span>AFPK 재무설계사</span>
+      </div></div>
+      <div><h3>협업 전문가 (삼성FP센터)</h3>
+        <div class="team">
+          <div>공인회계사</div>
+          <div>감정평가사</div>
+          <div>공인노무사</div>
+          <div>부동산 전문가</div>
+        </div></div>
+    </div>
+  </div>
+  <div class="folds">
+    <!-- 투자 원칙: B안 문구를 접힘으로 보존(스펙 2-3). 종목, 타이밍, 성과 수치는 넣지 않는다(자본시장법 제17조) -->
+    <details class="more invest"><summary>투자 원칙 보기</summary><div class="mb">
+      <p class="ih">투자는 <b>촉이 아니라 규칙</b>입니다. <span class="nb">살 때 이미 팔 자리를 정해 둡니다.</span></p>
+      <div class="ip">
+        <div><b>사기 전에 정하는 세 가지</b><span>왜 사는지, 얼마에 팔지, 얼마를 넣을지. 이 셋을 안 정하고 사면 그날 기분이 대신 정합니다.</span></div>
+        <div><b>몰라서 못 지키는 게 아닙니다</b><span>손절해야 한다는 걸 모르는 사람은 없습니다. 그런데 막상 그 가격이 오면 「조금만 더 기다려보자」가 나옵니다. 그 한 번이 계좌를 바꿉니다.</span></div>
+        <div><b>종목은 알려드리지 않습니다</b><span>알려드리면 다음에도 저에게 물으셔야 합니다. 무엇을 보고 어떻게 정하는지 아시면, 그다음부터는 혼자 하십니다.</span></div>
+      </div>
+    </div></details>
+    <details class="more"><summary>세미나와 강의</summary><div class="mb">
+      <p class="small" style="margin-top:0"><span class="nb">법인과 임직원 대상 단체 세미나,</span> <span class="nb">개인 대상 세미나를 합니다.</span> <span class="nb">참가 비용은 없습니다.</span></p>
+      <div class="chips" style="margin-top:12px">
+        <span>가지급금 정리</span><span>임원 퇴직금 재원</span><span>상속과 증여, 승계</span><span>비상장주식 평가</span><span>중대재해와 산재</span><span>퇴직연금 DB, DC, IRP</span><span>대표 보수와 배당 설계</span><span>임직원 자산관리 교육</span><span>임직원 보험 점검</span><span>주식 투자 원리</span><span>계좌별 과세 구조</span><span>해외주식과 세금</span><span>부동산 보유와 매각 판단</span><span>상속세 재원 만들기</span><span>은퇴 현금흐름</span><span>종합소득세 절세</span><span>건강보험료 구조</span><span>법인 전환 타이밍</span>
+      </div>
+    </div></details>
+  </div>
+</div></section>
+
+<!-- 3. 상담 영역 (2026-11-07 「담당 업무」에서 바이오와 같은 이름으로). 종전 주석: 담당 업무 (2026-10-24 사용자 확정 문안. 항목 이름만 적는다) -->
+<section class="sec gray" id="work"><div class="wrap">
+  <h2>상담 영역</h2>
+  <div class="work">
+    <div class="dept"><h3>법인</h3><ul>
+      <li>가업승계</li>
+      <li>비상장주식 평가</li>
+      <li>가지급금과 가수금 정리</li>
+      <li>임원 보수와 퇴직금 설계</li>
+      <li>정관과 규정 정비</li>
+      <li>대표 유고 대비</li>
+    </ul><a class="dlink" href="https://freelandx-ops.github.io/profile/business/">법인 컨설팅 자세히 보기 <span aria-hidden="true">&rarr;</span></a></div>
+    <div class="dept"><h3>개인사업자</h3><ul>
+      <li>종합소득세와 성실신고 점검</li>
+      <li>법인 전환과 현물출자 검토</li>
+      <li>가족 공동사업과 급여 설계</li>
+      <li>사업용 부동산 명의 정리</li>
+      <li>개인사업 가업승계</li>
+      <li>대표 유고 대비</li>
+      <li>건강보험료 점검</li>
+      <li>노후 자금 설계</li>
+    </ul></div>
+    <div class="dept"><h3>개인</h3><ul>
+      <li>상속세 계산과 납부 재원</li>
+      <li>증여 설계</li>
+      <li>부동산 매도와 보유 세금 비교</li>
+      <li>퇴직금과 매각 대금 세금 정리</li>
+      <li>보장 분석</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<!-- 4. 진행 방식 (2026-11-07 「서비스 영역」에서 내용에 맞게). 종전: B안 「받으시는 것」 원문. 가운뎃점과 생활어만 고쳤다(2026-10-24 사용자 지시) -->
+<section class="sec" id="service"><div class="wrap">
+  <h2>진행 방식</h2>
+  <div class="get">
+    <div class="items">
+      <div class="item"><div class="n">1</div><h3>자료 접수와 1차 분석</h3>
+        <p><span class="nb">부동산, 주식과 금융자산,</span> <span class="nb">회사 지분, 보험 자료를</span> <span class="nb">받아 미팅 전에</span> <span class="nb">1차 분석을 마칩니다.</span></p></div>
+      <div class="item"><div class="n">2</div><h3>미팅과 자산 전체 검토</h3>
+        <p><span class="nb">1차 분석을 놓고 만나</span> <span class="nb">어디에 얼마가 있고,</span> <span class="nb">세금이 어디서 과세되고,</span> <span class="nb">현금이 언제 모자라는지</span> <span class="nb">함께 확인합니다.</span></p></div>
+      <div class="item"><div class="n">3</div><h3>실행 목록 정리</h3>
+        <p><span class="nb">할 일을 1, 2, 3으로 정합니다.</span> <span class="nb">회계사, 감정평가사, 노무사가</span> <span class="nb">맡을 일은</span> <span class="nb">삼성FP센터 전문가와 같이 갑니다.</span></p></div>
+      <div class="item"><div class="n">4</div><h3>1년 관리</h3>
+        <p><span class="nb">세법이 바뀌거나</span> <span class="nb">자산이 움직이면</span> <span class="nb">정리한 것을 다시 봅니다.</span></p></div>
+    </div>
+    <!-- 정리 예시. 숫자는 넣지 않는다. 막대 폭은 구성 예시다 -->
+    <div class="sheet" aria-label="자산 현황 정리 예시">
+      <div class="hd"><b>자산 현황 정리</b><span>예시</span></div>
+      <div class="row"><div class="k">어디에 있나</div>
+        <div class="stack"><i style="width:46%;background:var(--blue)"></i><i style="width:24%;background:var(--blue-m)"></i><i style="width:20%;background:var(--blue-l)"></i><i style="width:10%;background:#D9DEEA"></i></div>
+        <div class="legend"><span style="--c:var(--blue)">부동산</span><span style="--c:var(--blue-m)">금융자산</span><span style="--c:var(--blue-l)">회사 지분</span><span style="--c:#D9DEEA">보험</span></div></div>
+      <div class="row"><div class="k">투자 자산은 어떻게 구성되어 있나</div>
+        <div class="stack"><i style="width:34%;background:var(--blue)"></i><i style="width:30%;background:var(--blue-m)"></i><i style="width:22%;background:var(--blue-l)"></i><i style="width:14%;background:#D9DEEA"></i></div>
+        <div class="legend"><span style="--c:var(--blue)">국내주식</span><span style="--c:var(--blue-m)">해외주식</span><span style="--c:var(--blue-l)">채권과 예금</span><span style="--c:#D9DEEA">현금</span></div>
+        <div class="tchips" style="margin-top:10px"><span>업종 편중</span><span>환 노출</span><span>중복 종목</span></div></div>
+      <div class="row"><div class="k">과세 항목</div>
+        <div class="tchips"><span>양도소득세</span><span>상속세</span><span>종합소득세</span><span>건강보험료</span></div></div>
+      <div class="row"><div class="k">현금이 모자라는 때</div>
+        <div class="tl"><span style="left:4%">지금</span><span style="left:50%">은퇴</span><span class="hot" style="left:92%">상속</span></div></div>
+      <div class="row"><div class="k">무엇부터</div>
+        <ol class="order"><li><b>1</b><i style="width:78%"></i></li><li><b>2</b><i style="width:58%"></i></li><li><b>3</b><i style="width:66%"></i></li></ol></div>
+      <p class="cap">숫자는 만나 뵙고 채웁니다.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 4. 레퍼런스와 계산기. 사례는 담당 업무 세 묶음에 하나씩(스펙 2-4 표 문안). 나머지 12건은 접힘 -->
+<section class="sec gray" id="cases"><div class="wrap">
+  <h2>레퍼런스</h2>
+  <div class="rwrap"><button type="button" class="rbtn prev" aria-label="이전 사례">&lsaquo;</button>
+  <div class="rail" id="caseRail">
+    <article class="case"><div class="tgs"><span class="tg">법인</span><span class="tg s">가지급금</span></div><div class="who">제조업 A대표님</div>
+      <p class="lab">상황</p><p class="tx">가지급금 5억원에 인정이자율 4.6% 기준으로 매년 약 2,300만원의 이자가 새로 붙고 있었습니다.</p>
+      <p class="lab">결과</p><p class="res">세부담을 키우지 않으면서 정리 재원이 만들어졌습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>가지급금이 생긴 원인을 항목별로 나누고, 증빙으로 정리되는 금액부터 걸러냈습니다.</li>
+        <li>남은 금액에 붙는 인정이자와, 폐업이나 양도 때 대표 상여로 처분될 위험을 연도별로 계산했습니다.</li>
+        <li>대표 개인 세금이 가장 덜 오르는 순서로 단기와 장기 상환 계획을 나눠 짰습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인사업자</span><span class="tg s">종합소득세</span></div><div class="who">프리랜서 L님</div>
+      <p class="lab">상황</p><p class="tx">매출은 그대로인데 세금만 매년 늘었습니다.</p>
+      <p class="lab">결과</p><p class="res">과세 구간을 낮추고, 건강보험료가 얼마나 따라올지도 미리 알게 됐습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>최근 신고서를 놓고 빠진 필요경비와 공제 항목을 찾았습니다. <small>(소득세법 제27조)</small></li>
+        <li>수입이 잡히는 시점을 조정할 여지를 봤습니다.</li>
+        <li>과세표준이 내려갈 때 건강보험료가 얼마나 달라지는지까지 같이 계산했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">부동산 세후 비교</span></div><div class="who">은퇴를 앞둔 E님</div>
+      <p class="lab">상황</p><p class="tx">부동산을 팔지 말지, 양도세 하나만 놓고 고민하고 계셨습니다.</p>
+      <p class="lab">결과</p><p class="res">팔 때와 들고 갈 때를 세후로 놓고 고르게 됐습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>팔 때의 양도세(장기보유 특별공제 반영)와, 들고 갈 때 매년 나가는 보유세를 같은 기간으로 놓았습니다.</li>
+        <li>판 돈을 어느 계좌에 담아 어떤 순서로 꺼낼지까지 이어서 계산했습니다.</li>
+        <li>두 경우를 세후 금액으로 나란히 비교했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">보장 분석</span></div><div class="who">기존 보험을 오래 유지해 온 H님</div>
+      <p class="lab">상황</p><p class="tx">의료 기술이 발전했는데 기존 보험은 중입자치료와 로봇 수술을 보장하지 못하고 있었습니다.</p>
+      <p class="lab">결과</p><p class="res">보장 분석 후 새 치료법까지 보장되도록 다시 설계했습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>가입한 증권 전체의 담보를 치료법 기준으로 대조했습니다.</li>
+        <li>보장되지 않는 치료를 확인했습니다.</li>
+        <li>비어 있는 담보 중심으로 보장을 설계했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">법인</span><span class="tg s">임원 퇴직금</span></div><div class="who">도소매업 B대표님</div>
+      <p class="lab">상황</p><p class="tx">퇴직 시점의 목돈 유출이 회사 현금을 흔들 수 있는 상태였습니다.</p>
+      <p class="lab">결과</p><p class="res">퇴직금이 계획된 비용이 되는 적립 구조가 생겼습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>정관과 퇴직금 규정을 판례 기준으로 점검했습니다. 구체적인 지급 기준이 없는 조항은 무효가 될 수 있어 먼저 고쳤습니다.</li>
+        <li>퇴직 시점별로 회사에서 한 번에 나갈 금액을 시뮬레이션했습니다.</li>
+        <li>그 금액을 해마다 나눠 쌓는 적립 구조를 설계했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">법인</span><span class="tg s">승계</span></div><div class="who">가족법인 C대표님</div>
+      <p class="lab">상황</p><p class="tx">2세에게 넘기려는데 언제, 어떤 방법으로 할지 정해지지 않았습니다.</p>
+      <p class="lab">결과</p><p class="res">가치가 오르기 전에 단계적으로 옮기는 로드맵이 섰습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>비상장주식을 상속세 및 증여세법의 보충적 평가방법으로 평가해, 지금 넘기면 얼마인지부터 냈습니다.</li>
+        <li>증여 시기와 방법에 따라 달라지는 세부담을 나란히 비교했습니다.</li>
+        <li>가치가 오르기 전에 옮길 수 있게 단계와 순서를 정했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">법인</span><span class="tg s">가족</span></div><div class="who">D대표님</div>
+      <p class="lab">상황</p><p class="tx">회사 대출의 연대보증과 상속세를 가족이 그대로 떠안는 구조였습니다.</p>
+      <p class="lab">결과</p><p class="res">회사에 무슨 일이 생겨도 가족 몫이 따로 남습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>대표가 떠안은 연대보증과 예상 상속세를 먼저 계산했습니다.</li>
+        <li>상속세 신고기한 6개월 안에 가족이 쓸 수 있는 현금이 얼마인지 맞춰 봤습니다. <small>(상속세 및 증여세법 제67조)</small></li>
+        <li>모자란 만큼 대표 개인 보험으로 재원을 따로 확보해, 회사 채무와 섞이지 않게 했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">법인</span><span class="tg s">현장 사고</span></div><div class="who">제조업 J대표님</div>
+      <p class="lab">상황</p><p class="tx">보험은 들어 있었는데 담보가 실제 손해를 덮지 못해 회사 돈으로 메웠습니다.</p>
+      <p class="lab">결과</p><p class="res">사고는 못 막아도 자산에서 나가는 금액은 정해 뒀습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>사고로 회사가 직접 메운 금액을 항목별로 셌습니다.</li>
+        <li>재물과 배상 담보를 지금의 자산 규모와 사업장 위험에 맞춰 다시 잡았습니다.</li>
+        <li>업종 산재보험료율이 맞게 적용됐는지도 같이 확인했습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">투자와 세금</span></div><div class="who">F님</div>
+      <p class="lab">상황</p><p class="tx">같은 종목을 여러 계좌에 나눠 갖고 계셨는데, 어느 계좌에서 파느냐로 세금이 갈리는 줄 모르셨습니다.</p>
+      <p class="lab">결과</p><p class="res">무엇을 어디에 담고 어디서 팔지 기준이 생겼습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>보유 종목을 일반계좌, ISA, 연금계좌별로 모았습니다.</li>
+        <li>계좌마다 과세 방식이 어떻게 다른지 정리하고, 무엇을 어디에 담고 어디서 팔지 기준을 세웠습니다.</li>
+        <li>퇴직금은 받은 날부터 60일 안에 연금계좌로 옮기는 계획까지 넣었습니다. <small>(소득세법 제146조)</small></li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">포트폴리오</span></div><div class="who">H님</div>
+      <p class="lab">상황</p><p class="tx">증권사 세 곳에 나눠 두고 분산했다고 생각하셨습니다.</p>
+      <p class="lab">결과</p><p class="res">상품 개수가 아니라 안에 든 것으로 분산을 다시 맞췄습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>세 곳의 보유 내역을 한 표로 합쳤습니다.</li>
+        <li>펀드와 ETF를 구성 종목까지 풀어 겹치는 종목과 업종, 국가, 환 노출을 확인했습니다.</li>
+        <li>해외 배당과 양도 과세가 계좌마다 어떻게 갈리는지 같이 놓고, 종목을 고르는 대신 비중을 다시 맞출 기준을 세웠습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">소득 중단</span></div><div class="who">K님</div>
+      <p class="lab">상황</p><p class="tx">실손으로 치료비는 해결됐는데, 정작 자산이 줄어든 것은 소득이 멈춘 기간이었습니다.</p>
+      <p class="lab">결과</p><p class="res">보험을 더 사기 전에 자산에서 빠질 금액부터 정했습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>치료 기간에 멈춘 소득과 그동안 나간 생활비를 계산했습니다.</li>
+        <li>어느 계좌에서 얼마를 먼저 꺼내 버틸지 인출 순서를 정했습니다.</li>
+        <li>그래도 모자란 구간만 보험 담보로 메웠습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">토지 매각</span></div><div class="who">공동 소유 P님 부부</div>
+      <p class="lab">상황</p><p class="tx">여러 필지로 흩어진 농지와 임야를 가족 셋이 나눠 갖고 있었고, 몇 년째 팔리지 않았습니다.</p>
+      <p class="lab">결과</p><p class="res">흩어진 땅을 한 조건으로 묶어, 소유자 모두가 서명한 매도의향서가 섰습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>필지마다 용도지역과 실거래가를 대조해 한꺼번에 팔 가격을 정했습니다.</li>
+        <li>주변 산업단지 계획이 이 땅에 해당되는지 시행사 쪽에 직접 확인했습니다.</li>
+        <li>공장과 창고 전문 중개사무소 여러 곳에 같은 자료를 동시에 보내고, 파는 해에 따라 달라지는 양도세는 세무 전문가와 나눠 보고 있습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인</span><span class="tg s">증여</span></div><div class="who">자녀에게 부동산을 넘기려는 R님 부부</div>
+      <p class="lab">상황</p><p class="tx">딸에게 아파트와 상가를 주려는데, 사위와 이혼하게 되면 그 재산이 나뉠까 걱정하셨습니다.</p>
+      <p class="lab">결과</p><p class="res">증여를 서두르기 전에, 재산이 나뉘지 않게 넘기는 순서가 섰습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>지금 증여할 때와 부모 명의로 두고 신탁으로 넘길 때, 이혼 재산분할에서 어떻게 달라지는지 비교했습니다.</li>
+        <li>현금 몫은 부모님 명의 보험과 보험금청구권신탁으로 받게 해 딸의 생활비와 섞이지 않게 했습니다.</li>
+        <li>꼭 지금 증여해야 한다면 명의와 계좌, 관리를 어떻게 나눌지 기준을 드렸습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인사업자</span><span class="tg s">건강보험료</span></div><div class="who">개인사업자 M님</div>
+      <p class="lab">상황</p><p class="tx">소득이 오르며 지역가입자 건강보험료가 크게 올랐습니다.</p>
+      <p class="lab">결과</p><p class="res">합법적으로 부담을 낮출 여지를 찾았습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>보험료를 소득 부분과 재산 부분으로 나눠 어디서 올랐는지 확인했습니다. <small>(국민건강보험법 제69조)</small></li>
+        <li>소득과 공제 구조를 점검했습니다.</li>
+        <li>세무 전문가와 함께 합법적으로 조정할 수 있는 항목을 골랐습니다.</li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인사업자</span><span class="tg s">법인 전환</span></div><div class="who">개인사업자 N님</div>
+      <p class="lab">상황</p><p class="tx">소득이 성실신고 구간에 들어섰습니다.</p>
+      <p class="lab">결과</p><p class="res">막연하던 법인 전환이 시점과 방법이 정해진 계획이 됐습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>개인으로 계속 갈 때와 법인으로 전환할 때의 세부담을 같은 소득으로 비교했습니다.</li>
+        <li>대표 급여와 퇴직금, 4대보험, 기장 비용, 사업용 부동산을 옮길 때 붙는 세금까지 넣었습니다.</li>
+        <li>이월과세를 받으면 5년 동안 지켜야 할 조건까지 계획에 넣었습니다. <small>(조세특례제한법 제32조)</small></li></ol></details></article>
+    <article class="case"><div class="tgs"><span class="tg">개인사업자</span><span class="tg s">가족 채무</span></div><div class="who">개인사업자 Q대표님</div>
+      <p class="lab">상황</p><p class="tx">본인 사업, 아버님 법인, 가족 대출이 서로 얽혀 있었는데 따로따로만 보고 있었습니다.</p>
+      <p class="lab">결과</p><p class="res">세 곳이 한 장의 구조로 보이고, 먼저 할 일 넷이 정해졌습니다.</p>
+      <details class="how"><summary>한 일 보기</summary><ol>
+        <li>아버님 법인 부채와 개인 채무, 가족 명의 재산을 한 표에 놓았습니다.</li>
+        <li>재산이 넘어간 시점에 따라 달라지는 법적 위험을 짚고, 확인할 서류를 드렸습니다.</li>
+        <li>사업이 멈춰도 가족 대출이 흔들리지 않도록 대표 본인 건강보험부터 설계했습니다.</li></ol></details></article>
+  </div>
+  <button type="button" class="rbtn next" aria-label="다음 사례">&rsaquo;</button></div>
+  <p class="rhint">옆으로 넘겨 보세요.</p>
+</div></section>
+
+<!-- 계산기: 문의 바로 위(스펙 2-4). 링크는 B안 주소 그대로 -->
+<section class="sec" id="calc"><div class="wrap">
+  <h2>계산기</h2>
+  <a class="calc main" href="https://freelandx-ops.github.io/profile/taxcheck/" target="_blank" rel="noopener"><span class="tg">통합 계산</span><b>세금 계산</b><em>상속세, 증여세, 양도세, 종부세, 비상장주식 평가, 급여와 배당, 대표 및 임직원 퇴직금 계산기, 가업승계</em><i>계산하기 <span aria-hidden="true">&rarr;</span></i></a>
+  <div class="rwrap" style="margin-top:14px"><button type="button" class="rbtn prev" aria-label="이전 자료">&lsaquo;</button>
+  <div class="rail eq" id="toolRail">
+    <a class="calc" href="https://freelandx-ops.github.io/profile/inherit/" target="_blank" rel="noopener"><span class="tg">상속세</span><b>상속세 계산기</b><em>납부 재원이 얼마나 부족한지</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/calc/" target="_blank" rel="noopener"><span class="tg">비상장주식</span><b>비상장주식 가치 계산기</b><em>재무제표 두 줄로 회사 가치</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/succession/" target="_blank" rel="noopener"><span class="tg">가업승계</span><b>가업상속 체크리스트</b><em>2026년 세제개편안 반영</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/tax7/" target="_blank" rel="noopener"><span class="tg">세법 개정</span><b>2026 세법개정 확정본</b><em>12월 2일 국회 본회의 통과안 기준</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/estate/" target="_blank" rel="noopener"><span class="tg">상속과 증여</span><b>상속 및 증여 케이스</b><em>재산은 그대로인데 세금이 달라지는 경우</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/cash/" target="_blank" rel="noopener"><span class="tg">현금 준비</span><b>자산가가 미리 해 두는 다섯</b><em>여섯 달 현금부터 인출 순서까지</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/retire/" target="_blank" rel="noopener"><span class="tg">은퇴</span><b>포트폴리오 계산기</b><em>은퇴 뒤 쓸 돈을 두 구간으로</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/variable/" target="_blank" rel="noopener"><span class="tg">변액보험</span><b>변액보험 계약 전 점검</b><em>열 가지로 내 조건에 맞는지</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/bigmoney/" target="_blank" rel="noopener"><span class="tg">사업과 투자</span><b>큰 돈을 쫓는 체크리스트</b><em>새 사업과 투자 전에 확인할 스무 가지 항목</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/flow/" target="_blank" rel="noopener"><span class="tg">자산 흐름</span><b>젊은 부자들이 돈을 옮기는 기준</b><em>선택 다섯마다 내 상황을 적어 보는 양식</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/nts/" target="_blank" rel="noopener"><span class="tg">사업자 절세</span><b>국세청이 직접 알려주는 절세 방법</b><em>사업자 38가지 요건과 체크</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/family/" target="_blank" rel="noopener"><span class="tg">가족법인</span><b>가족법인, 무엇부터 챙기면 되나</b><em>있으면 넘기는 순서, 없으면 처음 지분</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/senior/" target="_blank" rel="noopener"><span class="tg">고용지원금</span><b>정년 지난 직원 1명당 1,080만원</b><em>우리 회사가 받을 수 있는지 계산</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/deposit/" target="_blank" rel="noopener"><span class="tg">예금과 통장</span><b>통장에 있는 돈, 어디로 옮기면 되나</b><em>1억을 1년 두면 8만원, 예금은 288만원</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/safety/" target="_blank" rel="noopener"><span class="tg">중대재해</span><b>직원 한 명이 사망하면 얼마가 나가나</b><em>산재와 근재를 빼고 남는 금액을 계산</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/loan/" target="_blank" rel="noopener"><span class="tg">증여와 자녀 주택</span><b>자녀 집값, 얼마를 주고 얼마를 빌려주나</b><em>5억을 그냥 주면 5,820만원, 나눠 보태면 0원</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/stockgift/" target="_blank" rel="noopener"><span class="tg">증여와 주식</span><b>떨어진 주식, 지금 줄까 회복 뒤 줄까</b><em>지금 주면 970만원, 회복 뒤 주면 3,880만원</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+    <a class="calc" href="https://freelandx-ops.github.io/profile/income/" target="_blank" rel="noopener"><span class="tg">노후 생활비</span><b>월 200~300만원, 연금으로 받을 수 있을까</b><em>배당만이면 원금 6억 7천만원, 나눠 받으면 1억 5천만원</em><i>열기 <span aria-hidden="true">&rarr;</span></i></a>
+  </div>
+  <button type="button" class="rbtn next" aria-label="다음 자료">&rsaquo;</button></div>
+  <p class="rhint">옆으로 넘겨 보세요.</p>
+</div></section>
+
+<!-- 5. 문의. 폼 칸은 이름, 연락처, 상담하실 내용 셋(스펙 2-5). Gmail 상담신청 라벨은 발신자 필터라 숨은 칸을 빼도 걸린다 -->
+<section class="sec gray" id="ask"><div class="wrap">
+  <h2>문의하기</h2>
+  <form class="form" id="askForm" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="56ba5ceb-1e23-4de6-b6ca-7016a3e1e8d7">
+    <input type="hidden" name="subject" value="[상담신청] 상담 신청 (프로필)">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="fgrid">
+      <p class="moved" id="moved" hidden>적어 주신 고민은 아래에 있습니다. 이름과 연락처를 남기고 「문의 보내기」를 누르시면 됩니다.</p>
+      <div class="two">
+        <div><label class="lb" for="fName">이름 <i>*</i></label><input id="fName" name="이름" type="text" required placeholder="성함"></div>
+        <div><label class="lb" for="fTel">연락처 <i>*</i></label><input id="fTel" name="연락처" type="tel" required placeholder="010-0000-0000"></div>
+      </div>
+      <div><label class="lb" for="fMsg">지금 고민 한 줄 <em>(비워 두셔도 됩니다)</em></label><textarea id="fMsg" name="문의내용"></textarea></div>
+      <div class="consent">
+        <label><input type="checkbox" name="개인정보수집이용동의" value="동의함" required><span>[필수] 개인정보 수집과 이용에 동의합니다</span></label>
+        <details><summary>수집 항목, 이용 목적, 보유 기간</summary><div class="body">
+          <p>수집 항목: 이름, 연락처, 지금 고민 한 줄</p>
+          <p>이용 목적: 문의 접수와 연락</p>
+          <p>보유 기간: 상담 완료 후 1년이 지나면 지체 없이 파기</p>
+          <p>동의를 거부하실 수 있으며, 거부하시면 신청이 제한됩니다. 신청 내용은 Web3Forms를 거쳐 담당자 이메일로 전달됩니다.</p>
+        </div></details>
+      </div>
+      <button class="btn pri submit" type="submit">문의 보내기</button>
+      <p class="after">연락은 유영곤이 직접 드립니다.</p>
+    </div>
+  </form>
+  <div class="alts">
+    <a href="tel:01037325234">전화<small>010-3732-5234<br>요일 무관 09:00~21:00</small><span class="go">전화 걸기 &rarr;</span></a>
+    <a href="https://open.kakao.com/o/sPSLDLEi" target="_blank" rel="noopener">카카오톡<small>오픈채팅</small><span class="go">오픈채팅 열기 &rarr;</span></a>
+    <a href="mailto:freelandx@gmail.com">이메일<small>freelandx@gmail.com</small><span class="go">메일 보내기 &rarr;</span></a>
+  </div>
+</div></section>
+
+<div class="closing"><div class="wrap">
+  <p>버는 건 시장이 정하고<br>지키는 건 구조가 정합니다.</p>
+</div></div>
+
+<footer><div class="wrap">
+  <div class="sns">
+    <a href="https://www.instagram.com/wealthstructure.kr/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.threads.com/@wealthstructure.kr" target="_blank" rel="noopener">Threads</a>
+    <a href="https://blog.naver.com/seceder_" target="_blank" rel="noopener">Blog</a>
+    <a href="https://www.linkedin.com/in/yeonggon-yu-95054b4b/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  유영곤, 당신의 CFO<br>삼성생명, 삼성화재, 삼성증권 (삼성금융네트웍스)<br>
+  &copy; 2026. 본 페이지는 개인 소개와 비즈니스 목적으로 제작되었습니다.
+  <span class="lk"><a href="docs/" rel="nofollow">자료실</a></span>
+</div></footer>
+
+<a class="stick" id="stick" href="#ask">문의하기</a>
+
+<script>
+(function(){
+  // 고정 바: 첫 화면과 문의 구역이 보일 때는 숨긴다(폼을 가리지 않게)
+  var stick = document.getElementById('stick'), heroIn = true, askIn = false;
+  function upd(){ stick.classList.toggle('show', !heroIn && !askIn); }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ heroIn = e[0].isIntersecting; upd(); }).observe(document.getElementById('top'));
+    new IntersectionObserver(function(e){ askIn = e[0].isIntersecting; upd(); }, {threshold:0.05}).observe(document.getElementById('ask'));
+  } else { stick.classList.add('show'); }
+  // 좌우 스크롤 화살표(PC)
+  document.querySelectorAll('.rwrap').forEach(function(w){
+    var r = w.querySelector('.rail'), pv = w.querySelector('.prev'), nx = w.querySelector('.next');
+    if(!r || !pv || !nx) return;
+    function st(){ pv.disabled = r.scrollLeft <= 2; nx.disabled = r.scrollLeft + r.clientWidth >= r.scrollWidth - 2; }
+    pv.addEventListener('click', function(){ r.scrollBy({ left: -r.clientWidth, behavior:'smooth' }); });
+    nx.addEventListener('click', function(){ r.scrollBy({ left: r.clientWidth, behavior:'smooth' }); });
+    r.addEventListener('scroll', st, { passive:true }); window.addEventListener('resize', st); st();
+  });
+  // 첫 화면 한 줄 → 문의 폼으로 옮기고 이름 칸으로 간다(2026-12-01)
+  document.getElementById('quick').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var v = document.getElementById('qMsg').value.trim(), m = document.getElementById('fMsg'), n = document.getElementById('fName');
+    if(m && v){ if(m.value.indexOf(v) < 0) m.value = m.value ? m.value + '\n' + v : v; document.getElementById('moved').hidden = false; }
+    document.getElementById('ask').scrollIntoView({ behavior:'smooth' });
+    if(window.track) window.track('cta_click', { where: v ? 'hero_text' : 'hero' });
+    setTimeout(function(){ if(n) n.focus({ preventScroll:true }); }, 700);
+  });
+  var form = document.getElementById('askForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var btn = form.querySelector('.submit');
+    btn.disabled = true; btn.textContent = '보내는 중입니다';
+    fetch(form.action, { method:'POST', body:new FormData(form), headers:{ 'Accept':'application/json' } })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if(d && d.success){ form.innerHTML = '<div class="done"><b>문의를 받았습니다.</b>유영곤이 직접 먼저 연락드립니다.</div>'; }
+        else { throw new Error('fail'); }
+      })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = '문의 보내기';
+        form.querySelector('.after').textContent = '전송이 되지 않았습니다. 010-3732-5234로 전화나 문자를 주셔도 됩니다.';
+      });
+  });
+})();
+</script>
+<!-- 측정과 옛 주소 연결 -->
+<script>
+(function(){
+  var T = window.track || function(){};
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a') : null; if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(/^tel:/.test(h)) T('contact_click', { kind:'tel' });
+    else if(/open\.kakao\.com/.test(h)) T('contact_click', { kind:'kakao' });
+    else if(/^mailto:/.test(h)) T('contact_click', { kind:'mail' });
+    else if(h === '#ask'){
+      var where = a.closest('.bar') ? 'bar' : a.closest('.hero') ? 'hero' : a.closest('.stick') || a.classList.contains('stick') ? 'stick' : 'other';
+      T('cta_click', { where: where });
+    }
+    else if(a.classList.contains('dlink')) T('business_click', { where:'work' });
+    else if(a.closest('#calc')) T('tool_click', { href: h.replace(/^https?:\/\/[^/]+/, '').slice(0, 60) });
+  });
+  document.querySelectorAll('details.how').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){ var w = d.closest('.case'); T('case_open', { who: w ? (w.querySelector('.who')||{}).textContent : '' }); }
+    });
+  });
+  if('IntersectionObserver' in window){
+    var seen = {};
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting && !seen[en.target.id]){ seen[en.target.id] = 1; T('section_view', { section: en.target.id }); }
+      });
+    }, { threshold: 0.3 });
+    ['work','service','about','cases','calc','ask'].forEach(function(id){ var el = document.getElementById(id); if(el) io.observe(el); });
+    var form = document.getElementById('askForm');
+    if(form){
+      var fio = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ T('form_view', { form:'ask' }); fio.disconnect(); } }); }, { threshold: 0.3 });
+      fio.observe(form);
+    }
+  }
+  var f2 = document.getElementById('askForm');
+  if(f2){
+    var started = false;
+    f2.addEventListener('focusin', function(e){ if(!started && e.target.matches('input,select,textarea')){ started = true; T('form_start', { form:'ask' }); } });
+    f2.addEventListener('submit', function(){ T('form_submit', { form:'ask' }); });
+  }
+  // 옛 A안, B안 주소: 소개서, QR, 인스타, 스레드에 나간 링크를 C안의 맞는 구역으로 보낸다
+  function route(){
+    var h = (location.hash || '').slice(1); if(!h) return;
+    var map = { corp:'cases', per:'cases', biz:'cases', risk:'cases', quickdiag:'work', contact:'ask', tools:'calc', reads:'calc', seminar:'about', get:'service', how:'service', qs:'work', year:'work' };
+    var to = map[h]; if(!to) return;
+    var el = document.getElementById(to);
+    if(el) setTimeout(function(){ el.scrollIntoView(); }, 80);
+    T('legacy_hash', { from: h });
+  }
+  route();
+  window.addEventListener('hashchange', route);
+})();
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0997cb7a7cab430e8fc4e220baf1dc4f"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>
